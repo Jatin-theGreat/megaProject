@@ -1,0 +1,609 @@
+{"category": "kali", "command": "nmap -sV 192.168.1.1", "description": "Detect service versions on a target host.", "source": "sample", "tags": ["nmap", "recon"], "usage": "nmap -sV <target>"}
+{"category": "kali", "command": "nmap -sS -p 1-1000 192.168.1.1", "description": "Run a SYN scan against common ports.", "source": "sample", "tags": ["nmap", "recon"], "usage": "nmap -sS -p <ports> <target>"}
+{"category": "kali", "command": "nmap -A 192.168.1.1", "description": "Run OS detection, version detection, script scanning, and traceroute.", "source": "sample", "tags": ["nmap", "recon"], "usage": "nmap -A <target>"}
+{"category": "kali", "command": "hydra -l admin -P passwords.txt ssh://192.168.1.10", "description": "Try SSH login combinations for a single username.", "source": "sample", "tags": ["hydra", "password"], "usage": "hydra -l <user> -P <wordlist> ssh://<host>"}
+{"category": "kali", "command": "hydra -L users.txt -P passwords.txt ftp://192.168.1.10", "description": "Try FTP login combinations using username and password files.", "source": "sample", "tags": ["hydra", "password"], "usage": "hydra -L <users> -P <wordlist> ftp://<host>"}
+{"category": "kali", "command": "gobuster dir -u http://192.168.1.10 -w /usr/share/wordlists/dirb/common.txt", "description": "Discover web directories with a wordlist.", "source": "sample", "tags": ["gobuster", "web"], "usage": "gobuster dir -u <url> -w <wordlist>"}
+{"category": "kali", "command": "sqlmap -u http://site.local/index.php?id=1 --dbs", "description": "Enumerate databases from a vulnerable URL parameter.", "source": "sample", "tags": ["sqlmap", "web"], "usage": "sqlmap -u <url> --dbs"}
+{"category": "kali", "command": "nikto -h http://192.168.1.10", "description": "Scan a web server for known issues.", "source": "sample", "tags": ["nikto", "web"], "usage": "nikto -h <url>"}
+{"category": "kali", "command": "airmon-ng start wlan0", "description": "Enable monitor mode on a wireless interface.", "source": "sample", "tags": ["airmon-ng", "wireless"], "usage": "airmon-ng start <interface>"}
+{"category": "kali", "command": "airodump-ng wlan0mon", "description": "Capture wireless network information from a monitor interface.", "source": "sample", "tags": ["airodump-ng", "wireless"], "usage": "airodump-ng <monitor-interface>"}
+{"category": "devops", "command": "docker run --rm -it ubuntu:22.04 bash", "description": "Start an interactive disposable Ubuntu container.", "source": "sample", "tags": ["docker"], "usage": "docker run --rm -it <image> bash"}
+{"category": "devops", "command": "docker ps --format 'table {{.Names}}\\t{{.Status}}\\t{{.Ports}}'", "description": "List running containers in a readable table.", "source": "sample", "tags": ["docker"], "usage": "docker ps --format <template>"}
+{"category": "devops", "command": "kubectl get pods -A", "description": "List pods across all namespaces.", "source": "sample", "tags": ["kubectl"], "usage": "kubectl get pods -A"}
+{"category": "devops", "command": "git status --short", "description": "Show compact Git working tree status.", "source": "sample", "tags": ["git"], "usage": "git status --short"}
+{"category": "linux", "command": "find . -type f -name '*.log'", "description": "Find log files under the current directory.", "source": "sample", "tags": ["find"], "usage": "find <path> -type f -name <pattern>"}
+{"category": "kali", "command": "tools", "description": "Kali command pattern for tools", "source": "kali_tools_full", "tags": ["tools"], "usage": "tools"}
+{"category": "kali", "command": "aircrack-ng -w password.lst wpa.cap", "description": "Kali command pattern for aircrack-ng", "source": "kali_tools_full", "tags": ["aircrack-ng"], "usage": "aircrack-ng -w password.lst wpa.cap"}
+{"category": "kali", "command": "aircrack-ng all-ivs.ivs", "description": "Kali command pattern for aircrack-ng", "source": "kali_tools_full", "tags": ["aircrack-ng"], "usage": "aircrack-ng all-ivs.ivs"}
+{"category": "kali", "command": "aircrack-ng makeivs.ivs", "description": "Kali command pattern for aircrack-ng", "source": "kali_tools_full", "tags": ["aircrack-ng"], "usage": "aircrack-ng makeivs.ivs"}
+{"category": "kali", "command": "aircrack-ng -r airolib-db /root/wpa.cap", "description": "Kali command pattern for aircrack-ng", "source": "kali_tools_full", "tags": ["aircrack-ng"], "usage": "aircrack-ng -r airolib-db /root/wpa.cap"}
+{"category": "kali", "command": "airbase-ng -c 6 -e AlsoNotATrap -L -W 1 wlan0mon", "description": "Kali command pattern for airbase-ng", "source": "kali_tools_full", "tags": ["airbase-ng"], "usage": "airbase-ng -c 6 -e AlsoNotATrap -L -W 1 wlan0mon"}
+{"category": "kali", "command": "airbase-ng --help", "description": "Kali command pattern for airbase-ng", "source": "kali_tools_full", "tags": ["airbase-ng"], "usage": "airbase-ng --help"}
+{"category": "kali", "command": "aircrack-ng-1", "description": "Kali command pattern for aircrack-ng-1", "source": "kali_tools_full", "tags": ["aircrack-ng-1"], "usage": "aircrack-ng-1"}
+{"category": "kali", "command": "airdecap-ng -e test -p biscotte wpa.cap", "description": "Kali command pattern for airdecap-ng", "source": "kali_tools_full", "tags": ["airdecap-ng"], "usage": "airdecap-ng -e test -p biscotte wpa.cap"}
+{"category": "kali", "command": "airdecap-ng --help", "description": "Kali command pattern for airdecap-ng", "source": "kali_tools_full", "tags": ["airdecap-ng"], "usage": "airdecap-ng --help"}
+{"category": "kali", "command": "airdecloak-ng -h", "description": "Kali command pattern for airdecloak-ng", "source": "kali_tools_full", "tags": ["airdecloak-ng"], "usage": "airdecloak-ng -h"}
+{"category": "kali", "command": "aireplay-ng -9 wlan0mon", "description": "Kali command pattern for aireplay-ng", "source": "kali_tools_full", "tags": ["aireplay-ng"], "usage": "aireplay-ng -9 wlan0mon"}
+{"category": "kali", "command": "aireplay-ng -0 5 -a 8C:7F:3B:7E:81:B6 -c 00:08:22:B9:41:A1 wlan0mon", "description": "Kali command pattern for aireplay-ng", "source": "kali_tools_full", "tags": ["aireplay-ng"], "usage": "aireplay-ng -0 5 -a 8C:7F:3B:7E:81:B6 -c 00:08:22:B9:41:A1 wlan0mon"}
+{"category": "kali", "command": "aireplay-ng -1 6000 -e FBI-Van-24 -a F0:F2:49:82:DF:3B -h 3c:46:d8:4e:ef:aa wlan0mon", "description": "Kali command pattern for aireplay-ng", "source": "kali_tools_full", "tags": ["aireplay-ng"], "usage": "aireplay-ng -1 6000 -e FBI-Van-24 -a F0:F2:49:82:DF:3B -h 3c:46:d8:4e:ef:aa wlan0mon"}
+{"category": "kali", "command": "aireplay-ng --help", "description": "Kali command pattern for aireplay-ng", "source": "kali_tools_full", "tags": ["aireplay-ng"], "usage": "aireplay-ng --help"}
+{"category": "kali", "command": "airgraph-ng -i dump-01.csv -o capr.png -g CAPR", "description": "Kali command pattern for airgraph-ng", "source": "kali_tools_full", "tags": ["airgraph-ng"], "usage": "airgraph-ng -i dump-01.csv -o capr.png -g CAPR"}
+{"category": "kali", "command": "airgraph-ng -i dump-01.csv -o cpg.png -g CPG", "description": "Kali command pattern for airgraph-ng", "source": "kali_tools_full", "tags": ["airgraph-ng"], "usage": "airgraph-ng -i dump-01.csv -o cpg.png -g CPG"}
+{"category": "kali", "command": "airgraph-ng -h", "description": "Kali command pattern for airgraph-ng", "source": "kali_tools_full", "tags": ["airgraph-ng"], "usage": "airgraph-ng -h"}
+{"category": "kali", "command": "airgraph-ng-1", "description": "Kali command pattern for airgraph-ng-1", "source": "kali_tools_full", "tags": ["airgraph-ng-1"], "usage": "airgraph-ng-1"}
+{"category": "kali", "command": "airmon-ng", "description": "Kali command pattern for airmon-ng", "source": "kali_tools_full", "tags": ["airmon-ng"], "usage": "airmon-ng"}
+{"category": "kali", "command": "airmon-ng check", "description": "Kali command pattern for airmon-ng", "source": "kali_tools_full", "tags": ["airmon-ng"], "usage": "airmon-ng check"}
+{"category": "kali", "command": "airmon-ng check kill", "description": "Kali command pattern for airmon-ng", "source": "kali_tools_full", "tags": ["airmon-ng"], "usage": "airmon-ng check kill"}
+{"category": "kali", "command": "airmon-ng start wlan0 6", "description": "Kali command pattern for airmon-ng", "source": "kali_tools_full", "tags": ["airmon-ng"], "usage": "airmon-ng start wlan0 6"}
+{"category": "kali", "command": "airodump-join -h", "description": "Kali command pattern for airodump-join", "source": "kali_tools_full", "tags": ["airodump-join"], "usage": "airodump-join -h"}
+{"category": "kali", "command": "airodump-ng -c 6 -w /root/chan6 wlan0mon", "description": "Kali command pattern for airodump-ng", "source": "kali_tools_full", "tags": ["airodump-ng"], "usage": "airodump-ng -c 6 -w /root/chan6 wlan0mon"}
+{"category": "kali", "command": "airodump-ng -d FC:15:B4:00:00:00 -m FF:FF:FF:00:00:00 wlan0mon", "description": "Kali command pattern for airodump-ng", "source": "kali_tools_full", "tags": ["airodump-ng"], "usage": "airodump-ng -d FC:15:B4:00:00:00 -m FF:FF:FF:00:00:00 wlan0mon"}
+{"category": "kali", "command": "airodump-ng --help", "description": "Kali command pattern for airodump-ng", "source": "kali_tools_full", "tags": ["airodump-ng"], "usage": "airodump-ng --help"}
+{"category": "kali", "command": "airodump-ng-oui-update", "description": "Kali command pattern for airodump-ng-oui-update", "source": "kali_tools_full", "tags": ["airodump-ng-oui-update"], "usage": "airodump-ng-oui-update"}
+{"category": "kali", "command": "airolib-ng airolib-db --import essid /root/essid.txt", "description": "Kali command pattern for airolib-ng", "source": "kali_tools_full", "tags": ["airolib-ng"], "usage": "airolib-ng airolib-db --import essid /root/essid.txt"}
+{"category": "kali", "command": "airolib-ng airolib-db --import passwd /usr/share/doc/aircrack-ng/examples/password.lst", "description": "Kali command pattern for airolib-ng", "source": "kali_tools_full", "tags": ["airolib-ng"], "usage": "airolib-ng airolib-db --import passwd /usr/share/doc/aircrack-ng/examples/password.lst"}
+{"category": "kali", "command": "airolib-ng airolib-db --batch", "description": "Kali command pattern for airolib-ng", "source": "kali_tools_full", "tags": ["airolib-ng"], "usage": "airolib-ng airolib-db --batch"}
+{"category": "kali", "command": "airolib-ng -h", "description": "Kali command pattern for airolib-ng", "source": "kali_tools_full", "tags": ["airolib-ng"], "usage": "airolib-ng -h"}
+{"category": "kali", "command": "airserv-ng -p 4444 -d wlan0mon -c 6", "description": "Kali command pattern for airserv-ng", "source": "kali_tools_full", "tags": ["airserv-ng"], "usage": "airserv-ng -p 4444 -d wlan0mon -c 6"}
+{"category": "kali", "command": "airserv-ng -h", "description": "Kali command pattern for airserv-ng", "source": "kali_tools_full", "tags": ["airserv-ng"], "usage": "airserv-ng -h"}
+{"category": "kali", "command": "airtun-ng -a DE:AD:BE:EF:CA:FE -w 1234567890 wlan0mon", "description": "Kali command pattern for airtun-ng", "source": "kali_tools_full", "tags": ["airtun-ng"], "usage": "airtun-ng -a DE:AD:BE:EF:CA:FE -w 1234567890 wlan0mon"}
+{"category": "kali", "command": "airtun-ng --help", "description": "Kali command pattern for airtun-ng", "source": "kali_tools_full", "tags": ["airtun-ng"], "usage": "airtun-ng --help"}
+{"category": "kali", "command": "airventriloquist-ng --help", "description": "Kali command pattern for airventriloquist-ng", "source": "kali_tools_full", "tags": ["airventriloquist-ng"], "usage": "airventriloquist-ng --help"}
+{"category": "kali", "command": "besside-ng -W -v wlan0mon", "description": "Kali command pattern for besside-ng", "source": "kali_tools_full", "tags": ["besside-ng"], "usage": "besside-ng -W -v wlan0mon"}
+{"category": "kali", "command": "besside-ng -h", "description": "Kali command pattern for besside-ng", "source": "kali_tools_full", "tags": ["besside-ng"], "usage": "besside-ng -h"}
+{"category": "kali", "command": "besside-ng-crawler -h", "description": "Kali command pattern for besside-ng-crawler", "source": "kali_tools_full", "tags": ["besside-ng-crawler"], "usage": "besside-ng-crawler -h"}
+{"category": "kali", "command": "buddy-ng", "description": "Kali command pattern for buddy-ng", "source": "kali_tools_full", "tags": ["buddy-ng"], "usage": "buddy-ng"}
+{"category": "kali", "command": "buddy-ng -h", "description": "Kali command pattern for buddy-ng", "source": "kali_tools_full", "tags": ["buddy-ng"], "usage": "buddy-ng -h"}
+{"category": "kali", "command": "dcrack -h", "description": "Kali command pattern for dcrack", "source": "kali_tools_full", "tags": ["dcrack"], "usage": "dcrack -h"}
+{"category": "kali", "command": "easside-ng -v de:ad:be:ef:ca:fe -m 3c:46:d8:4e:ef:aa -s 127.0.0.1 -f wlan0mon -c 6", "description": "Kali command pattern for easside-ng", "source": "kali_tools_full", "tags": ["easside-ng"], "usage": "easside-ng -v de:ad:be:ef:ca:fe -m 3c:46:d8:4e:ef:aa -s 127.0.0.1 -f wlan0mon -c 6"}
+{"category": "kali", "command": "easside-ng -h", "description": "Kali command pattern for easside-ng", "source": "kali_tools_full", "tags": ["easside-ng"], "usage": "easside-ng -h"}
+{"category": "kali", "command": "ivstools --convert wep_64_ptw.cap out.ivs", "description": "Kali command pattern for ivstools", "source": "kali_tools_full", "tags": ["ivstools"], "usage": "ivstools --convert wep_64_ptw.cap out.ivs"}
+{"category": "kali", "command": "ivstools --merge *.ivs /root/all-ivs.ivs", "description": "Kali command pattern for ivstools", "source": "kali_tools_full", "tags": ["ivstools"], "usage": "ivstools --merge *.ivs /root/all-ivs.ivs"}
+{"category": "kali", "command": "ivstools -h", "description": "Kali command pattern for ivstools", "source": "kali_tools_full", "tags": ["ivstools"], "usage": "ivstools -h"}
+{"category": "kali", "command": "kstats -h", "description": "Kali command pattern for kstats", "source": "kali_tools_full", "tags": ["kstats"], "usage": "kstats -h"}
+{"category": "kali", "command": "makeivs-ng -b de:ad:be:ef:ca:fe -k 123456789ABCDEF123456789AB -w makeivs.ivs", "description": "Kali command pattern for makeivs-ng", "source": "kali_tools_full", "tags": ["makeivs-ng"], "usage": "makeivs-ng -b de:ad:be:ef:ca:fe -k 123456789ABCDEF123456789AB -w makeivs.ivs"}
+{"category": "kali", "command": "makeivs-ng -h", "description": "Kali command pattern for makeivs-ng", "source": "kali_tools_full", "tags": ["makeivs-ng"], "usage": "makeivs-ng -h"}
+{"category": "kali", "command": "packetforge-ng --help", "description": "Kali command pattern for packetforge-ng", "source": "kali_tools_full", "tags": ["packetforge-ng"], "usage": "packetforge-ng --help"}
+{"category": "kali", "command": "tkiptun-ng --help", "description": "Kali command pattern for tkiptun-ng", "source": "kali_tools_full", "tags": ["tkiptun-ng"], "usage": "tkiptun-ng --help"}
+{"category": "kali", "command": "wesside-ng -i wlan0mon -v de:ad:be:ef:ca:fe", "description": "Kali command pattern for wesside-ng", "source": "kali_tools_full", "tags": ["wesside-ng"], "usage": "wesside-ng -i wlan0mon -v de:ad:be:ef:ca:fe"}
+{"category": "kali", "command": "wesside-ng -h", "description": "Kali command pattern for wesside-ng", "source": "kali_tools_full", "tags": ["wesside-ng"], "usage": "wesside-ng -h"}
+{"category": "kali", "command": "wpaclean /root/handshakes.cap wpa-psk-linksys.cap wpa.cap", "description": "Kali command pattern for wpaclean", "source": "kali_tools_full", "tags": ["wpaclean"], "usage": "wpaclean /root/handshakes.cap wpa-psk-linksys.cap wpa.cap"}
+{"category": "kali", "command": "wpaclean -h", "description": "Kali command pattern for wpaclean", "source": "kali_tools_full", "tags": ["wpaclean"], "usage": "wpaclean -h"}
+{"category": "kali", "command": "airgeddon -h", "description": "Kali command pattern for airgeddon", "source": "kali_tools_full", "tags": ["airgeddon"], "usage": "airgeddon -h"}
+{"category": "kali", "command": "all-tools", "description": "Kali command pattern for all-tools", "source": "kali_tools_full", "tags": ["all-tools"], "usage": "all-tools"}
+{"category": "kali", "command": "amass -h", "description": "Kali command pattern for amass", "source": "kali_tools_full", "tags": ["amass"], "usage": "amass -h"}
+{"category": "kali", "command": "arjun -h", "description": "Kali command pattern for arjun", "source": "kali_tools_full", "tags": ["arjun"], "usage": "arjun -h"}
+{"category": "kali", "command": "armitage", "description": "Kali command pattern for armitage", "source": "kali_tools_full", "tags": ["armitage"], "usage": "armitage"}
+{"category": "kali", "command": "armitage-1", "description": "Kali command pattern for armitage-1", "source": "kali_tools_full", "tags": ["armitage-1"], "usage": "armitage-1"}
+{"category": "kali", "command": "teamserver 192.168.1.202 s3cr3t", "description": "Kali command pattern for teamserver", "source": "kali_tools_full", "tags": ["teamserver"], "usage": "teamserver 192.168.1.202 s3cr3t"}
+{"category": "kali", "command": "teamserver -h", "description": "Kali command pattern for teamserver", "source": "kali_tools_full", "tags": ["teamserver"], "usage": "teamserver -h"}
+{"category": "kali", "command": "arp-scan -l", "description": "Kali command pattern for arp-scan", "source": "kali_tools_full", "tags": ["arp-scan"], "usage": "arp-scan -l"}
+{"category": "kali", "command": "arp-scan -I eth0 --srcaddr=DE:AD:BE:EF:CA:FE 192.168.86.0/24", "description": "Kali command pattern for arp-scan", "source": "kali_tools_full", "tags": ["arp-scan"], "usage": "arp-scan -I eth0 --srcaddr=DE:AD:BE:EF:CA:FE 192.168.86.0/24"}
+{"category": "kali", "command": "arp-scan -h", "description": "Kali command pattern for arp-scan", "source": "kali_tools_full", "tags": ["arp-scan"], "usage": "arp-scan -h"}
+{"category": "kali", "command": "arp-fingerprint -h", "description": "Kali command pattern for arp-fingerprint", "source": "kali_tools_full", "tags": ["arp-fingerprint"], "usage": "arp-fingerprint -h"}
+{"category": "kali", "command": "arp-scan-1", "description": "Kali command pattern for arp-scan-1", "source": "kali_tools_full", "tags": ["arp-scan-1"], "usage": "arp-scan-1"}
+{"category": "kali", "command": "get-iab", "description": "Kali command pattern for get-iab", "source": "kali_tools_full", "tags": ["get-iab"], "usage": "get-iab"}
+{"category": "kali", "command": "get-oui --help", "description": "Kali command pattern for get-oui", "source": "kali_tools_full", "tags": ["get-oui"], "usage": "get-oui --help"}
+{"category": "kali", "command": "arping --help", "description": "Kali command pattern for arping", "source": "kali_tools_full", "tags": ["arping"], "usage": "arping --help"}
+{"category": "kali", "command": "assetfinder -h", "description": "Kali command pattern for assetfinder", "source": "kali_tools_full", "tags": ["assetfinder"], "usage": "assetfinder -h"}
+{"category": "kali", "command": "autopsy -h", "description": "Kali command pattern for autopsy", "source": "kali_tools_full", "tags": ["autopsy"], "usage": "autopsy -h"}
+{"category": "kali", "command": "bed -s HTTP -t 192.168.1.15", "description": "Kali command pattern for bed", "source": "kali_tools_full", "tags": ["bed"], "usage": "bed -s HTTP -t 192.168.1.15"}
+{"category": "kali", "command": "bed -h", "description": "Kali command pattern for bed", "source": "kali_tools_full", "tags": ["bed"], "usage": "bed -h"}
+{"category": "kali", "command": "beef-xss", "description": "Kali command pattern for beef-xss", "source": "kali_tools_full", "tags": ["beef-xss"], "usage": "beef-xss"}
+{"category": "kali", "command": "beef-xss -h", "description": "Kali command pattern for beef-xss", "source": "kali_tools_full", "tags": ["beef-xss"], "usage": "beef-xss -h"}
+{"category": "kali", "command": "beef-xss-1", "description": "Kali command pattern for beef-xss-1", "source": "kali_tools_full", "tags": ["beef-xss-1"], "usage": "beef-xss-1"}
+{"category": "kali", "command": "beef-xss-stop -h", "description": "Kali command pattern for beef-xss-stop", "source": "kali_tools_full", "tags": ["beef-xss-stop"], "usage": "beef-xss-stop -h"}
+{"category": "kali", "command": "bettercap", "description": "Kali command pattern for bettercap", "source": "kali_tools_full", "tags": ["bettercap"], "usage": "bettercap"}
+{"category": "kali", "command": "bettercap -h", "description": "Kali command pattern for bettercap", "source": "kali_tools_full", "tags": ["bettercap"], "usage": "bettercap -h"}
+{"category": "kali", "command": "bloodhound -h", "description": "Kali command pattern for bloodhound", "source": "kali_tools_full", "tags": ["bloodhound"], "usage": "bloodhound -h"}
+{"category": "kali", "command": "bloodhound-1", "description": "Kali command pattern for bloodhound-1", "source": "kali_tools_full", "tags": ["bloodhound-1"], "usage": "bloodhound-1"}
+{"category": "kali", "command": "bloodhound-setup -h", "description": "Kali command pattern for bloodhound-setup", "source": "kali_tools_full", "tags": ["bloodhound-setup"], "usage": "bloodhound-setup -h"}
+{"category": "kali", "command": "bloodyAD -h", "description": "Kali command pattern for bloodyad", "source": "kali_tools_full", "tags": ["bloodyad"], "usage": "bloodyAD -h"}
+{"category": "kali", "command": "bloodyad-1", "description": "Kali command pattern for bloodyad-1", "source": "kali_tools_full", "tags": ["bloodyad-1"], "usage": "bloodyad-1"}
+{"category": "kali", "command": "bully -e 6F36E6 wlan0mon", "description": "Kali command pattern for bully", "source": "kali_tools_full", "tags": ["bully"], "usage": "bully -e 6F36E6 wlan0mon"}
+{"category": "kali", "command": "bully -h", "description": "Kali command pattern for bully", "source": "kali_tools_full", "tags": ["bully"], "usage": "bully -h"}
+{"category": "kali", "command": "burpsuite --help", "description": "Kali command pattern for burpsuite", "source": "kali_tools_full", "tags": ["burpsuite"], "usage": "burpsuite --help"}
+{"category": "kali", "command": "cadaver -h", "description": "Kali command pattern for cadaver", "source": "kali_tools_full", "tags": ["cadaver"], "usage": "cadaver -h"}
+{"category": "kali", "command": "caido", "description": "Kali command pattern for caido", "source": "kali_tools_full", "tags": ["caido"], "usage": "caido"}
+{"category": "kali", "command": "cewl -d 2 -m 5 -w docswords.txt https://example.com", "description": "Kali command pattern for cewl", "source": "kali_tools_full", "tags": ["cewl"], "usage": "cewl -d 2 -m 5 -w docswords.txt https://example.com"}
+{"category": "kali", "command": "cewl -h", "description": "Kali command pattern for cewl", "source": "kali_tools_full", "tags": ["cewl"], "usage": "cewl -h"}
+{"category": "kali", "command": "cewl-1", "description": "Kali command pattern for cewl-1", "source": "kali_tools_full", "tags": ["cewl-1"], "usage": "cewl-1"}
+{"category": "kali", "command": "fab-cewl -h", "description": "Kali command pattern for fab-cewl", "source": "kali_tools_full", "tags": ["fab-cewl"], "usage": "fab-cewl -h"}
+{"category": "kali", "command": "chirp", "description": "Kali command pattern for chirp", "source": "kali_tools_full", "tags": ["chirp"], "usage": "chirp"}
+{"category": "kali", "command": "chirpc -h", "description": "Kali command pattern for chirpc", "source": "kali_tools_full", "tags": ["chirpc"], "usage": "chirpc -h"}
+{"category": "kali", "command": "chirpw -h", "description": "Kali command pattern for chirpw", "source": "kali_tools_full", "tags": ["chirpw"], "usage": "chirpw -h"}
+{"category": "kali", "command": "experttune -h", "description": "Kali command pattern for experttune", "source": "kali_tools_full", "tags": ["experttune"], "usage": "experttune -h"}
+{"category": "kali", "command": "cowpatty -d cowpatty_dict -r Kismet-20181113-13-37-00-1.pcapdump -s 6F36E6", "description": "Kali command pattern for cowpatty", "source": "kali_tools_full", "tags": ["cowpatty"], "usage": "cowpatty -d cowpatty_dict -r Kismet-20181113-13-37-00-1.pcapdump -s 6F36E6"}
+{"category": "kali", "command": "cowpatty -h", "description": "Kali command pattern for cowpatty", "source": "kali_tools_full", "tags": ["cowpatty"], "usage": "cowpatty -h"}
+{"category": "kali", "command": "cowpatty-1", "description": "Kali command pattern for cowpatty-1", "source": "kali_tools_full", "tags": ["cowpatty-1"], "usage": "cowpatty-1"}
+{"category": "kali", "command": "genpmk -f /usr/share/wordlists/nmap.lst -d cowpatty_dict -s securenet", "description": "Kali command pattern for genpmk", "source": "kali_tools_full", "tags": ["genpmk"], "usage": "genpmk -f /usr/share/wordlists/nmap.lst -d cowpatty_dict -s securenet"}
+{"category": "kali", "command": "genpmk -h", "description": "Kali command pattern for genpmk", "source": "kali_tools_full", "tags": ["genpmk"], "usage": "genpmk -h"}
+{"category": "kali", "command": "crackmapexec -h", "description": "Kali command pattern for crackmapexec", "source": "kali_tools_full", "tags": ["crackmapexec"], "usage": "crackmapexec -h"}
+{"category": "kali", "command": "cmedb -h", "description": "Kali command pattern for cmedb", "source": "kali_tools_full", "tags": ["cmedb"], "usage": "cmedb -h"}
+{"category": "kali", "command": "crackmapexec-1", "description": "Kali command pattern for crackmapexec-1", "source": "kali_tools_full", "tags": ["crackmapexec-1"], "usage": "crackmapexec-1"}
+{"category": "kali", "command": "crunch 6 6 0123456789abcdef -o 6chars.txt", "description": "Kali command pattern for crunch", "source": "kali_tools_full", "tags": ["crunch"], "usage": "crunch 6 6 0123456789abcdef -o 6chars.txt"}
+{"category": "kali", "command": "crunch -h", "description": "Kali command pattern for crunch", "source": "kali_tools_full", "tags": ["crunch"], "usage": "crunch -h"}
+{"category": "kali", "command": "dirb http://192.168.1.224/ /usr/share/wordlists/dirb/common.txt", "description": "Kali command pattern for dirb", "source": "kali_tools_full", "tags": ["dirb"], "usage": "dirb http://192.168.1.224/ /usr/share/wordlists/dirb/common.txt"}
+{"category": "kali", "command": "dirb-1", "description": "Kali command pattern for dirb-1", "source": "kali_tools_full", "tags": ["dirb-1"], "usage": "dirb-1"}
+{"category": "kali", "command": "dirb-gendict -h", "description": "Kali command pattern for dirb-gendict", "source": "kali_tools_full", "tags": ["dirb-gendict"], "usage": "dirb-gendict -h"}
+{"category": "kali", "command": "html2dic", "description": "Kali command pattern for html2dic", "source": "kali_tools_full", "tags": ["html2dic"], "usage": "html2dic"}
+{"category": "kali", "command": "dirbuster -h", "description": "Kali command pattern for dirbuster", "source": "kali_tools_full", "tags": ["dirbuster"], "usage": "dirbuster -h"}
+{"category": "kali", "command": "dirsearch -h", "description": "Kali command pattern for dirsearch", "source": "kali_tools_full", "tags": ["dirsearch"], "usage": "dirsearch -h"}
+{"category": "kali", "command": "dmitry -winsepo example.txt example.com", "description": "Kali command pattern for dmitry", "source": "kali_tools_full", "tags": ["dmitry"], "usage": "dmitry -winsepo example.txt example.com"}
+{"category": "kali", "command": "dmitry -h", "description": "Kali command pattern for dmitry", "source": "kali_tools_full", "tags": ["dmitry"], "usage": "dmitry -h"}
+{"category": "kali", "command": "dnschef", "description": "Kali command pattern for dnschef", "source": "kali_tools_full", "tags": ["dnschef"], "usage": "dnschef"}
+{"category": "kali", "command": "dnschef -h", "description": "Kali command pattern for dnschef", "source": "kali_tools_full", "tags": ["dnschef"], "usage": "dnschef -h"}
+{"category": "kali", "command": "dnsenum --noreverse -o mydomain.xml example.com", "description": "Kali command pattern for dnsenum", "source": "kali_tools_full", "tags": ["dnsenum"], "usage": "dnsenum --noreverse -o mydomain.xml example.com"}
+{"category": "kali", "command": "dnsenum -h", "description": "Kali command pattern for dnsenum", "source": "kali_tools_full", "tags": ["dnsenum"], "usage": "dnsenum -h"}
+{"category": "kali", "command": "dnsrecon -d example.com -D /usr/share/wordlists/dnsmap.txt -t std --xml dnsrecon.xml", "description": "Kali command pattern for dnsrecon", "source": "kali_tools_full", "tags": ["dnsrecon"], "usage": "dnsrecon -d example.com -D /usr/share/wordlists/dnsmap.txt -t std --xml dnsrecon.xml"}
+{"category": "kali", "command": "dnsrecon -h", "description": "Kali command pattern for dnsrecon", "source": "kali_tools_full", "tags": ["dnsrecon"], "usage": "dnsrecon -h"}
+{"category": "kali", "command": "dvwa", "description": "Kali command pattern for dvwa", "source": "kali_tools_full", "tags": ["dvwa"], "usage": "dvwa"}
+{"category": "kali", "command": "dvwa-start", "description": "Kali command pattern for dvwa-start", "source": "kali_tools_full", "tags": ["dvwa-start"], "usage": "dvwa-start"}
+{"category": "kali", "command": "dvwa-stop", "description": "Kali command pattern for dvwa-stop", "source": "kali_tools_full", "tags": ["dvwa-stop"], "usage": "dvwa-stop"}
+{"category": "kali", "command": "emailharvester -h", "description": "Kali command pattern for emailharvester", "source": "kali_tools_full", "tags": ["emailharvester"], "usage": "emailharvester -h"}
+{"category": "kali", "command": "ettercap -h", "description": "Kali command pattern for ettercap", "source": "kali_tools_full", "tags": ["ettercap"], "usage": "ettercap -h"}
+{"category": "kali", "command": "ettercap-1", "description": "Kali command pattern for ettercap-1", "source": "kali_tools_full", "tags": ["ettercap-1"], "usage": "ettercap-1"}
+{"category": "kali", "command": "ettercap-common", "description": "Kali command pattern for ettercap-common", "source": "kali_tools_full", "tags": ["ettercap-common"], "usage": "ettercap-common"}
+{"category": "kali", "command": "ettercap-graphical", "description": "Kali command pattern for ettercap-graphical", "source": "kali_tools_full", "tags": ["ettercap-graphical"], "usage": "ettercap-graphical"}
+{"category": "kali", "command": "ettercap-pkexec", "description": "Kali command pattern for ettercap-pkexec", "source": "kali_tools_full", "tags": ["ettercap-pkexec"], "usage": "ettercap-pkexec"}
+{"category": "kali", "command": "ettercap-text-only", "description": "Kali command pattern for ettercap-text-only", "source": "kali_tools_full", "tags": ["ettercap-text-only"], "usage": "ettercap-text-only"}
+{"category": "kali", "command": "etterfilter -h", "description": "Kali command pattern for etterfilter", "source": "kali_tools_full", "tags": ["etterfilter"], "usage": "etterfilter -h"}
+{"category": "kali", "command": "etterfilter-1", "description": "Kali command pattern for etterfilter-1", "source": "kali_tools_full", "tags": ["etterfilter-1"], "usage": "etterfilter-1"}
+{"category": "kali", "command": "etterlog -h", "description": "Kali command pattern for etterlog", "source": "kali_tools_full", "tags": ["etterlog"], "usage": "etterlog -h"}
+{"category": "kali", "command": "etterlog-1", "description": "Kali command pattern for etterlog-1", "source": "kali_tools_full", "tags": ["etterlog-1"], "usage": "etterlog-1"}
+{"category": "kali", "command": "evil-winrm -h", "description": "Kali command pattern for evil-winrm", "source": "kali_tools_full", "tags": ["evil-winrm"], "usage": "evil-winrm -h"}
+{"category": "kali", "command": "eyewitness -f /root/urls.txt -d screens --headless", "description": "Kali command pattern for eyewitness", "source": "kali_tools_full", "tags": ["eyewitness"], "usage": "eyewitness -f /root/urls.txt -d screens --headless"}
+{"category": "kali", "command": "EyeWitness #", "description": "Kali command pattern for eyewitness", "source": "kali_tools_full", "tags": ["eyewitness"], "usage": "EyeWitness #"}
+{"category": "kali", "command": "eyewitness -h", "description": "Kali command pattern for eyewitness", "source": "kali_tools_full", "tags": ["eyewitness"], "usage": "eyewitness -h"}
+{"category": "kali", "command": "eyewitness-1", "description": "Kali command pattern for eyewitness-1", "source": "kali_tools_full", "tags": ["eyewitness-1"], "usage": "eyewitness-1"}
+{"category": "kali", "command": "geckodriver -h", "description": "Kali command pattern for geckodriver", "source": "kali_tools_full", "tags": ["geckodriver"], "usage": "geckodriver -h"}
+{"category": "kali", "command": "fern-wifi-cracker", "description": "Kali command pattern for fern-wifi-cracker", "source": "kali_tools_full", "tags": ["fern-wifi-cracker"], "usage": "fern-wifi-cracker"}
+{"category": "kali", "command": "feroxbuster --help", "description": "Kali command pattern for feroxbuster", "source": "kali_tools_full", "tags": ["feroxbuster"], "usage": "feroxbuster --help"}
+{"category": "kali", "command": "ffuf -h", "description": "Kali command pattern for ffuf", "source": "kali_tools_full", "tags": ["ffuf"], "usage": "ffuf -h"}
+{"category": "kali", "command": "fierce --domain example.com", "description": "Kali command pattern for fierce", "source": "kali_tools_full", "tags": ["fierce"], "usage": "fierce --domain example.com"}
+{"category": "kali", "command": "fierce -h", "description": "Kali command pattern for fierce", "source": "kali_tools_full", "tags": ["fierce"], "usage": "fierce -h"}
+{"category": "kali", "command": "gemini-cli -h", "description": "Kali command pattern for gemini-cli", "source": "kali_tools_full", "tags": ["gemini-cli"], "usage": "gemini-cli -h"}
+{"category": "kali", "command": "gobuster -h", "description": "Kali command pattern for gobuster", "source": "kali_tools_full", "tags": ["gobuster"], "usage": "gobuster -h"}
+{"category": "kali", "command": "hash-identifier", "description": "Kali command pattern for hash-identifier", "source": "kali_tools_full", "tags": ["hash-identifier"], "usage": "hash-identifier"}
+{"category": "kali", "command": "hash-identifier -h", "description": "Kali command pattern for hash-identifier", "source": "kali_tools_full", "tags": ["hash-identifier"], "usage": "hash-identifier -h"}
+{"category": "kali", "command": "hashcat -b", "description": "Kali command pattern for hashcat", "source": "kali_tools_full", "tags": ["hashcat"], "usage": "hashcat -b"}
+{"category": "kali", "command": "hashcat -m 500 example500.hash /usr/share/wordlists/sqlmap.txt", "description": "Kali command pattern for hashcat", "source": "kali_tools_full", "tags": ["hashcat"], "usage": "hashcat -m 500 example500.hash /usr/share/wordlists/sqlmap.txt"}
+{"category": "kali", "command": "hashcat -h", "description": "Kali command pattern for hashcat", "source": "kali_tools_full", "tags": ["hashcat"], "usage": "hashcat -h"}
+{"category": "kali", "command": "hashcat-1", "description": "Kali command pattern for hashcat-1", "source": "kali_tools_full", "tags": ["hashcat-1"], "usage": "hashcat-1"}
+{"category": "kali", "command": "hashcat-data", "description": "Kali command pattern for hashcat-data", "source": "kali_tools_full", "tags": ["hashcat-data"], "usage": "hashcat-data"}
+{"category": "kali", "command": "hping3 --traceroute -V -1 www.example.com", "description": "Kali command pattern for hping3", "source": "kali_tools_full", "tags": ["hping3"], "usage": "hping3 --traceroute -V -1 www.example.com"}
+{"category": "kali", "command": "hping3 -h", "description": "Kali command pattern for hping3", "source": "kali_tools_full", "tags": ["hping3"], "usage": "hping3 -h"}
+{"category": "kali", "command": "hydra -l root -P /usr/share/wordlists/metasploit/unix_passwords.txt -t 6 ssh://192.168.1.123", "description": "Kali command pattern for hydra", "source": "kali_tools_full", "tags": ["hydra"], "usage": "hydra -l root -P /usr/share/wordlists/metasploit/unix_passwords.txt -t 6 ssh://192.168.1.123"}
+{"category": "kali", "command": "hydra -C ./dpl4hydra_linksys.lst -t 1 192.168.1.1 http-get /index.asp", "description": "Kali command pattern for hydra", "source": "kali_tools_full", "tags": ["hydra"], "usage": "hydra -C ./dpl4hydra_linksys.lst -t 1 192.168.1.1 http-get /index.asp"}
+{"category": "kali", "command": "hydra -h", "description": "Kali command pattern for hydra", "source": "kali_tools_full", "tags": ["hydra"], "usage": "hydra -h"}
+{"category": "kali", "command": "dpl4hydra -h", "description": "Kali command pattern for dpl4hydra", "source": "kali_tools_full", "tags": ["dpl4hydra"], "usage": "dpl4hydra -h"}
+{"category": "kali", "command": "dpl4hydra linksys", "description": "Kali command pattern for dpl4hydra", "source": "kali_tools_full", "tags": ["dpl4hydra"], "usage": "dpl4hydra linksys"}
+{"category": "kali", "command": "hydra-1", "description": "Kali command pattern for hydra-1", "source": "kali_tools_full", "tags": ["hydra-1"], "usage": "hydra-1"}
+{"category": "kali", "command": "hydra-wizard", "description": "Kali command pattern for hydra-wizard", "source": "kali_tools_full", "tags": ["hydra-wizard"], "usage": "hydra-wizard"}
+{"category": "kali", "command": "pw-inspector -i /usr/share/wordlists/nmap.lst -o /root/passes.txt -m 6 -M 10", "description": "Kali command pattern for pw-inspector", "source": "kali_tools_full", "tags": ["pw-inspector"], "usage": "pw-inspector -i /usr/share/wordlists/nmap.lst -o /root/passes.txt -m 6 -M 10"}
+{"category": "kali", "command": "pw-inspector -h", "description": "Kali command pattern for pw-inspector", "source": "kali_tools_full", "tags": ["pw-inspector"], "usage": "pw-inspector -h"}
+{"category": "kali", "command": "impacket-scripts", "description": "Kali command pattern for impacket-scripts", "source": "kali_tools_full", "tags": ["impacket-scripts"], "usage": "impacket-scripts"}
+{"category": "kali", "command": "impacket-addcomputer -h", "description": "Kali command pattern for impacket-addcomputer", "source": "kali_tools_full", "tags": ["impacket-addcomputer"], "usage": "impacket-addcomputer -h"}
+{"category": "kali", "command": "impacket-atexec -h", "description": "Kali command pattern for impacket-atexec", "source": "kali_tools_full", "tags": ["impacket-atexec"], "usage": "impacket-atexec -h"}
+{"category": "kali", "command": "impacket-changepasswd -h", "description": "Kali command pattern for impacket-changepasswd", "source": "kali_tools_full", "tags": ["impacket-changepasswd"], "usage": "impacket-changepasswd -h"}
+{"category": "kali", "command": "impacket-dacledit -h", "description": "Kali command pattern for impacket-dacledit", "source": "kali_tools_full", "tags": ["impacket-dacledit"], "usage": "impacket-dacledit -h"}
+{"category": "kali", "command": "impacket-dcomexec -h", "description": "Kali command pattern for impacket-dcomexec", "source": "kali_tools_full", "tags": ["impacket-dcomexec"], "usage": "impacket-dcomexec -h"}
+{"category": "kali", "command": "impacket-describeTicket -h", "description": "Kali command pattern for impacket-describeticket", "source": "kali_tools_full", "tags": ["impacket-describeticket"], "usage": "impacket-describeTicket -h"}
+{"category": "kali", "command": "impacket-dpapi -h", "description": "Kali command pattern for impacket-dpapi", "source": "kali_tools_full", "tags": ["impacket-dpapi"], "usage": "impacket-dpapi -h"}
+{"category": "kali", "command": "impacket-DumpNTLMInfo -h", "description": "Kali command pattern for impacket-dumpntlminfo", "source": "kali_tools_full", "tags": ["impacket-dumpntlminfo"], "usage": "impacket-DumpNTLMInfo -h"}
+{"category": "kali", "command": "impacket-esentutl -h", "description": "Kali command pattern for impacket-esentutl", "source": "kali_tools_full", "tags": ["impacket-esentutl"], "usage": "impacket-esentutl -h"}
+{"category": "kali", "command": "impacket-exchanger -h", "description": "Kali command pattern for impacket-exchanger", "source": "kali_tools_full", "tags": ["impacket-exchanger"], "usage": "impacket-exchanger -h"}
+{"category": "kali", "command": "impacket-findDelegation -h", "description": "Kali command pattern for impacket-finddelegation", "source": "kali_tools_full", "tags": ["impacket-finddelegation"], "usage": "impacket-findDelegation -h"}
+{"category": "kali", "command": "impacket-Get-GPPPassword -h", "description": "Kali command pattern for impacket-get-gpppassword", "source": "kali_tools_full", "tags": ["impacket-get-gpppassword"], "usage": "impacket-Get-GPPPassword -h"}
+{"category": "kali", "command": "impacket-GetADComputers -h", "description": "Kali command pattern for impacket-getadcomputers", "source": "kali_tools_full", "tags": ["impacket-getadcomputers"], "usage": "impacket-GetADComputers -h"}
+{"category": "kali", "command": "impacket-GetADUsers -h", "description": "Kali command pattern for impacket-getadusers", "source": "kali_tools_full", "tags": ["impacket-getadusers"], "usage": "impacket-GetADUsers -h"}
+{"category": "kali", "command": "impacket-getArch -h", "description": "Kali command pattern for impacket-getarch", "source": "kali_tools_full", "tags": ["impacket-getarch"], "usage": "impacket-getArch -h"}
+{"category": "kali", "command": "impacket-GetLAPSPassword -h", "description": "Kali command pattern for impacket-getlapspassword", "source": "kali_tools_full", "tags": ["impacket-getlapspassword"], "usage": "impacket-GetLAPSPassword -h"}
+{"category": "kali", "command": "impacket-GetNPUsers -h", "description": "Kali command pattern for impacket-getnpusers", "source": "kali_tools_full", "tags": ["impacket-getnpusers"], "usage": "impacket-GetNPUsers -h"}
+{"category": "kali", "command": "impacket-getPac -h", "description": "Kali command pattern for impacket-getpac", "source": "kali_tools_full", "tags": ["impacket-getpac"], "usage": "impacket-getPac -h"}
+{"category": "kali", "command": "impacket-getST -h", "description": "Kali command pattern for impacket-getst", "source": "kali_tools_full", "tags": ["impacket-getst"], "usage": "impacket-getST -h"}
+{"category": "kali", "command": "impacket-getTGT -h", "description": "Kali command pattern for impacket-gettgt", "source": "kali_tools_full", "tags": ["impacket-gettgt"], "usage": "impacket-getTGT -h"}
+{"category": "kali", "command": "impacket-GetUserSPNs -h", "description": "Kali command pattern for impacket-getuserspns", "source": "kali_tools_full", "tags": ["impacket-getuserspns"], "usage": "impacket-GetUserSPNs -h"}
+{"category": "kali", "command": "impacket-goldenPac -h", "description": "Kali command pattern for impacket-goldenpac", "source": "kali_tools_full", "tags": ["impacket-goldenpac"], "usage": "impacket-goldenPac -h"}
+{"category": "kali", "command": "impacket-karmaSMB --help", "description": "Kali command pattern for impacket-karmasmb", "source": "kali_tools_full", "tags": ["impacket-karmasmb"], "usage": "impacket-karmaSMB --help"}
+{"category": "kali", "command": "impacket-keylistattack -h", "description": "Kali command pattern for impacket-keylistattack", "source": "kali_tools_full", "tags": ["impacket-keylistattack"], "usage": "impacket-keylistattack -h"}
+{"category": "kali", "command": "impacket-lookupsid -h", "description": "Kali command pattern for impacket-lookupsid", "source": "kali_tools_full", "tags": ["impacket-lookupsid"], "usage": "impacket-lookupsid -h"}
+{"category": "kali", "command": "impacket-machine_role -h", "description": "Kali command pattern for impacket-machine_role", "source": "kali_tools_full", "tags": ["impacket-machine_role"], "usage": "impacket-machine_role -h"}
+{"category": "kali", "command": "impacket-mimikatz -h", "description": "Kali command pattern for impacket-mimikatz", "source": "kali_tools_full", "tags": ["impacket-mimikatz"], "usage": "impacket-mimikatz -h"}
+{"category": "kali", "command": "impacket-mqtt_check --help", "description": "Kali command pattern for impacket-mqtt_check", "source": "kali_tools_full", "tags": ["impacket-mqtt_check"], "usage": "impacket-mqtt_check --help"}
+{"category": "kali", "command": "impacket-mssqlclient -h", "description": "Kali command pattern for impacket-mssqlclient", "source": "kali_tools_full", "tags": ["impacket-mssqlclient"], "usage": "impacket-mssqlclient -h"}
+{"category": "kali", "command": "impacket-mssqlinstance -h", "description": "Kali command pattern for impacket-mssqlinstance", "source": "kali_tools_full", "tags": ["impacket-mssqlinstance"], "usage": "impacket-mssqlinstance -h"}
+{"category": "kali", "command": "impacket-net -h", "description": "Kali command pattern for impacket-net", "source": "kali_tools_full", "tags": ["impacket-net"], "usage": "impacket-net -h"}
+{"category": "kali", "command": "impacket-ntfs-read -h", "description": "Kali command pattern for impacket-ntfs-read", "source": "kali_tools_full", "tags": ["impacket-ntfs-read"], "usage": "impacket-ntfs-read -h"}
+{"category": "kali", "command": "impacket-ntlmrelayx -h", "description": "Kali command pattern for impacket-ntlmrelayx", "source": "kali_tools_full", "tags": ["impacket-ntlmrelayx"], "usage": "impacket-ntlmrelayx -h"}
+{"category": "kali", "command": "impacket-owneredit -h", "description": "Kali command pattern for impacket-owneredit", "source": "kali_tools_full", "tags": ["impacket-owneredit"], "usage": "impacket-owneredit -h"}
+{"category": "kali", "command": "impacket-ping -h", "description": "Kali command pattern for impacket-ping", "source": "kali_tools_full", "tags": ["impacket-ping"], "usage": "impacket-ping -h"}
+{"category": "kali", "command": "impacket-ping6 -h", "description": "Kali command pattern for impacket-ping6", "source": "kali_tools_full", "tags": ["impacket-ping6"], "usage": "impacket-ping6 -h"}
+{"category": "kali", "command": "impacket-psexec -h", "description": "Kali command pattern for impacket-psexec", "source": "kali_tools_full", "tags": ["impacket-psexec"], "usage": "impacket-psexec -h"}
+{"category": "kali", "command": "impacket-raiseChild -h", "description": "Kali command pattern for impacket-raisechild", "source": "kali_tools_full", "tags": ["impacket-raisechild"], "usage": "impacket-raiseChild -h"}
+{"category": "kali", "command": "impacket-rbcd -h", "description": "Kali command pattern for impacket-rbcd", "source": "kali_tools_full", "tags": ["impacket-rbcd"], "usage": "impacket-rbcd -h"}
+{"category": "kali", "command": "impacket-rdp_check -h", "description": "Kali command pattern for impacket-rdp_check", "source": "kali_tools_full", "tags": ["impacket-rdp_check"], "usage": "impacket-rdp_check -h"}
+{"category": "kali", "command": "impacket-reg -h", "description": "Kali command pattern for impacket-reg", "source": "kali_tools_full", "tags": ["impacket-reg"], "usage": "impacket-reg -h"}
+{"category": "kali", "command": "impacket-registry-read -h", "description": "Kali command pattern for impacket-registry-read", "source": "kali_tools_full", "tags": ["impacket-registry-read"], "usage": "impacket-registry-read -h"}
+{"category": "kali", "command": "impacket-rpcmap -h", "description": "Kali command pattern for impacket-rpcmap", "source": "kali_tools_full", "tags": ["impacket-rpcmap"], "usage": "impacket-rpcmap -h"}
+{"category": "kali", "command": "impacket-sambaPipe -h", "description": "Kali command pattern for impacket-sambapipe", "source": "kali_tools_full", "tags": ["impacket-sambapipe"], "usage": "impacket-sambaPipe -h"}
+{"category": "kali", "command": "impacket-services -h", "description": "Kali command pattern for impacket-services", "source": "kali_tools_full", "tags": ["impacket-services"], "usage": "impacket-services -h"}
+{"category": "kali", "command": "impacket-smbclient -h", "description": "Kali command pattern for impacket-smbclient", "source": "kali_tools_full", "tags": ["impacket-smbclient"], "usage": "impacket-smbclient -h"}
+{"category": "kali", "command": "impacket-smbexec -h", "description": "Kali command pattern for impacket-smbexec", "source": "kali_tools_full", "tags": ["impacket-smbexec"], "usage": "impacket-smbexec -h"}
+{"category": "kali", "command": "impacket-smbserver -h", "description": "Kali command pattern for impacket-smbserver", "source": "kali_tools_full", "tags": ["impacket-smbserver"], "usage": "impacket-smbserver -h"}
+{"category": "kali", "command": "impacket-sniff -h", "description": "Kali command pattern for impacket-sniff", "source": "kali_tools_full", "tags": ["impacket-sniff"], "usage": "impacket-sniff -h"}
+{"category": "kali", "command": "impacket-sniffer -h", "description": "Kali command pattern for impacket-sniffer", "source": "kali_tools_full", "tags": ["impacket-sniffer"], "usage": "impacket-sniffer -h"}
+{"category": "kali", "command": "impacket-split -h", "description": "Kali command pattern for impacket-split", "source": "kali_tools_full", "tags": ["impacket-split"], "usage": "impacket-split -h"}
+{"category": "kali", "command": "impacket-ticketConverter -h", "description": "Kali command pattern for impacket-ticketconverter", "source": "kali_tools_full", "tags": ["impacket-ticketconverter"], "usage": "impacket-ticketConverter -h"}
+{"category": "kali", "command": "impacket-ticketer -h", "description": "Kali command pattern for impacket-ticketer", "source": "kali_tools_full", "tags": ["impacket-ticketer"], "usage": "impacket-ticketer -h"}
+{"category": "kali", "command": "impacket-tstool -h", "description": "Kali command pattern for impacket-tstool", "source": "kali_tools_full", "tags": ["impacket-tstool"], "usage": "impacket-tstool -h"}
+{"category": "kali", "command": "impacket-wmipersist -h", "description": "Kali command pattern for impacket-wmipersist", "source": "kali_tools_full", "tags": ["impacket-wmipersist"], "usage": "impacket-wmipersist -h"}
+{"category": "kali", "command": "impacket-wmiquery -h", "description": "Kali command pattern for impacket-wmiquery", "source": "kali_tools_full", "tags": ["impacket-wmiquery"], "usage": "impacket-wmiquery -h"}
+{"category": "kali", "command": "john --wordlist=/usr/share/john/password.lst --rules unshadowed.txt", "description": "Kali command pattern for john", "source": "kali_tools_full", "tags": ["john"], "usage": "john --wordlist=/usr/share/john/password.lst --rules unshadowed.txt"}
+{"category": "kali", "command": "john -h", "description": "Kali command pattern for john", "source": "kali_tools_full", "tags": ["john"], "usage": "john -h"}
+{"category": "kali", "command": "1password2john", "description": "Kali command pattern for 1password2john", "source": "kali_tools_full", "tags": ["1password2john"], "usage": "1password2john"}
+{"category": "kali", "command": "7z2john", "description": "Kali command pattern for 7z2john", "source": "kali_tools_full", "tags": ["7z2john"], "usage": "7z2john"}
+{"category": "kali", "command": "adxcsouf2john", "description": "Kali command pattern for adxcsouf2john", "source": "kali_tools_full", "tags": ["adxcsouf2john"], "usage": "adxcsouf2john"}
+{"category": "kali", "command": "aem2john", "description": "Kali command pattern for aem2john", "source": "kali_tools_full", "tags": ["aem2john"], "usage": "aem2john"}
+{"category": "kali", "command": "aix2john -h", "description": "Kali command pattern for aix2john", "source": "kali_tools_full", "tags": ["aix2john"], "usage": "aix2john -h"}
+{"category": "kali", "command": "andotp2john", "description": "Kali command pattern for andotp2john", "source": "kali_tools_full", "tags": ["andotp2john"], "usage": "andotp2john"}
+{"category": "kali", "command": "androidbackup2john", "description": "Kali command pattern for androidbackup2john", "source": "kali_tools_full", "tags": ["androidbackup2john"], "usage": "androidbackup2john"}
+{"category": "kali", "command": "androidfde2john -h", "description": "Kali command pattern for androidfde2john", "source": "kali_tools_full", "tags": ["androidfde2john"], "usage": "androidfde2john -h"}
+{"category": "kali", "command": "ansible2john", "description": "Kali command pattern for ansible2john", "source": "kali_tools_full", "tags": ["ansible2john"], "usage": "ansible2john"}
+{"category": "kali", "command": "apex2john", "description": "Kali command pattern for apex2john", "source": "kali_tools_full", "tags": ["apex2john"], "usage": "apex2john"}
+{"category": "kali", "command": "applenotes2john", "description": "Kali command pattern for applenotes2john", "source": "kali_tools_full", "tags": ["applenotes2john"], "usage": "applenotes2john"}
+{"category": "kali", "command": "aruba2john", "description": "Kali command pattern for aruba2john", "source": "kali_tools_full", "tags": ["aruba2john"], "usage": "aruba2john"}
+{"category": "kali", "command": "atmail2john", "description": "Kali command pattern for atmail2john", "source": "kali_tools_full", "tags": ["atmail2john"], "usage": "atmail2john"}
+{"category": "kali", "command": "axcrypt2john", "description": "Kali command pattern for axcrypt2john", "source": "kali_tools_full", "tags": ["axcrypt2john"], "usage": "axcrypt2john"}
+{"category": "kali", "command": "base64conv -h", "description": "Kali command pattern for base64conv", "source": "kali_tools_full", "tags": ["base64conv"], "usage": "base64conv -h"}
+{"category": "kali", "command": "bestcrypt2john", "description": "Kali command pattern for bestcrypt2john", "source": "kali_tools_full", "tags": ["bestcrypt2john"], "usage": "bestcrypt2john"}
+{"category": "kali", "command": "bitcoin2john", "description": "Kali command pattern for bitcoin2john", "source": "kali_tools_full", "tags": ["bitcoin2john"], "usage": "bitcoin2john"}
+{"category": "kali", "command": "bitlocker2john -h", "description": "Kali command pattern for bitlocker2john", "source": "kali_tools_full", "tags": ["bitlocker2john"], "usage": "bitlocker2john -h"}
+{"category": "kali", "command": "bitshares2john", "description": "Kali command pattern for bitshares2john", "source": "kali_tools_full", "tags": ["bitshares2john"], "usage": "bitshares2john"}
+{"category": "kali", "command": "bitwarden2john", "description": "Kali command pattern for bitwarden2john", "source": "kali_tools_full", "tags": ["bitwarden2john"], "usage": "bitwarden2john"}
+{"category": "kali", "command": "bks2john -h", "description": "Kali command pattern for bks2john", "source": "kali_tools_full", "tags": ["bks2john"], "usage": "bks2john -h"}
+{"category": "kali", "command": "blockchain2john -h", "description": "Kali command pattern for blockchain2john", "source": "kali_tools_full", "tags": ["blockchain2john"], "usage": "blockchain2john -h"}
+{"category": "kali", "command": "calc_stat -h", "description": "Kali command pattern for calc_stat", "source": "kali_tools_full", "tags": ["calc_stat"], "usage": "calc_stat -h"}
+{"category": "kali", "command": "ccache2john", "description": "Kali command pattern for ccache2john", "source": "kali_tools_full", "tags": ["ccache2john"], "usage": "ccache2john"}
+{"category": "kali", "command": "cisco2john -h", "description": "Kali command pattern for cisco2john", "source": "kali_tools_full", "tags": ["cisco2john"], "usage": "cisco2john -h"}
+{"category": "kali", "command": "cprepair -h", "description": "Kali command pattern for cprepair", "source": "kali_tools_full", "tags": ["cprepair"], "usage": "cprepair -h"}
+{"category": "kali", "command": "cracf2john", "description": "Kali command pattern for cracf2john", "source": "kali_tools_full", "tags": ["cracf2john"], "usage": "cracf2john"}
+{"category": "kali", "command": "dashlane2john", "description": "Kali command pattern for dashlane2john", "source": "kali_tools_full", "tags": ["dashlane2john"], "usage": "dashlane2john"}
+{"category": "kali", "command": "deepsound2john -h", "description": "Kali command pattern for deepsound2john", "source": "kali_tools_full", "tags": ["deepsound2john"], "usage": "deepsound2john -h"}
+{"category": "kali", "command": "diskcryptor2john", "description": "Kali command pattern for diskcryptor2john", "source": "kali_tools_full", "tags": ["diskcryptor2john"], "usage": "diskcryptor2john"}
+{"category": "kali", "command": "dmg2john", "description": "Kali command pattern for dmg2john", "source": "kali_tools_full", "tags": ["dmg2john"], "usage": "dmg2john"}
+{"category": "kali", "command": "dmg2john-1", "description": "Kali command pattern for dmg2john-1", "source": "kali_tools_full", "tags": ["dmg2john-1"], "usage": "dmg2john-1"}
+{"category": "kali", "command": "dpapimk2john", "description": "Kali command pattern for dpapimk2john", "source": "kali_tools_full", "tags": ["dpapimk2john"], "usage": "dpapimk2john"}
+{"category": "kali", "command": "eapmd5tojohn -h", "description": "Kali command pattern for eapmd5tojohn", "source": "kali_tools_full", "tags": ["eapmd5tojohn"], "usage": "eapmd5tojohn -h"}
+{"category": "kali", "command": "ecryptfs2john", "description": "Kali command pattern for ecryptfs2john", "source": "kali_tools_full", "tags": ["ecryptfs2john"], "usage": "ecryptfs2john"}
+{"category": "kali", "command": "ejabberd2john", "description": "Kali command pattern for ejabberd2john", "source": "kali_tools_full", "tags": ["ejabberd2john"], "usage": "ejabberd2john"}
+{"category": "kali", "command": "electrum2john -h", "description": "Kali command pattern for electrum2john", "source": "kali_tools_full", "tags": ["electrum2john"], "usage": "electrum2john -h"}
+{"category": "kali", "command": "encfs2john", "description": "Kali command pattern for encfs2john", "source": "kali_tools_full", "tags": ["encfs2john"], "usage": "encfs2john"}
+{"category": "kali", "command": "enpass2john", "description": "Kali command pattern for enpass2john", "source": "kali_tools_full", "tags": ["enpass2john"], "usage": "enpass2john"}
+{"category": "kali", "command": "enpass5tojohn", "description": "Kali command pattern for enpass5tojohn", "source": "kali_tools_full", "tags": ["enpass5tojohn"], "usage": "enpass5tojohn"}
+{"category": "kali", "command": "ethereum2john", "description": "Kali command pattern for ethereum2john", "source": "kali_tools_full", "tags": ["ethereum2john"], "usage": "ethereum2john"}
+{"category": "kali", "command": "filezilla2john", "description": "Kali command pattern for filezilla2john", "source": "kali_tools_full", "tags": ["filezilla2john"], "usage": "filezilla2john"}
+{"category": "kali", "command": "geli2john", "description": "Kali command pattern for geli2john", "source": "kali_tools_full", "tags": ["geli2john"], "usage": "geli2john"}
+{"category": "kali", "command": "genmkvpwd -h", "description": "Kali command pattern for genmkvpwd", "source": "kali_tools_full", "tags": ["genmkvpwd"], "usage": "genmkvpwd -h"}
+{"category": "kali", "command": "gpg2john", "description": "Kali command pattern for gpg2john", "source": "kali_tools_full", "tags": ["gpg2john"], "usage": "gpg2john"}
+{"category": "kali", "command": "hccap2john", "description": "Kali command pattern for hccap2john", "source": "kali_tools_full", "tags": ["hccap2john"], "usage": "hccap2john"}
+{"category": "kali", "command": "hccapx2john -h", "description": "Kali command pattern for hccapx2john", "source": "kali_tools_full", "tags": ["hccapx2john"], "usage": "hccapx2john -h"}
+{"category": "kali", "command": "htdigest2john", "description": "Kali command pattern for htdigest2john", "source": "kali_tools_full", "tags": ["htdigest2john"], "usage": "htdigest2john"}
+{"category": "kali", "command": "ibmiscanner2john", "description": "Kali command pattern for ibmiscanner2john", "source": "kali_tools_full", "tags": ["ibmiscanner2john"], "usage": "ibmiscanner2john"}
+{"category": "kali", "command": "ikescan2john", "description": "Kali command pattern for ikescan2john", "source": "kali_tools_full", "tags": ["ikescan2john"], "usage": "ikescan2john"}
+{"category": "kali", "command": "ios7tojohn", "description": "Kali command pattern for ios7tojohn", "source": "kali_tools_full", "tags": ["ios7tojohn"], "usage": "ios7tojohn"}
+{"category": "kali", "command": "itunes_backup2john", "description": "Kali command pattern for itunes_backup2john", "source": "kali_tools_full", "tags": ["itunes_backup2john"], "usage": "itunes_backup2john"}
+{"category": "kali", "command": "iwork2john", "description": "Kali command pattern for iwork2john", "source": "kali_tools_full", "tags": ["iwork2john"], "usage": "iwork2john"}
+{"category": "kali", "command": "john-1", "description": "Kali command pattern for john-1", "source": "kali_tools_full", "tags": ["john-1"], "usage": "john-1"}
+{"category": "kali", "command": "john-data", "description": "Kali command pattern for john-data", "source": "kali_tools_full", "tags": ["john-data"], "usage": "john-data"}
+{"category": "kali", "command": "kdcdump2john", "description": "Kali command pattern for kdcdump2john", "source": "kali_tools_full", "tags": ["kdcdump2john"], "usage": "kdcdump2john"}
+{"category": "kali", "command": "keepass2john -h", "description": "Kali command pattern for keepass2john", "source": "kali_tools_full", "tags": ["keepass2john"], "usage": "keepass2john -h"}
+{"category": "kali", "command": "keychain2john", "description": "Kali command pattern for keychain2john", "source": "kali_tools_full", "tags": ["keychain2john"], "usage": "keychain2john"}
+{"category": "kali", "command": "keyring2john -h", "description": "Kali command pattern for keyring2john", "source": "kali_tools_full", "tags": ["keyring2john"], "usage": "keyring2john -h"}
+{"category": "kali", "command": "keystore2john -h", "description": "Kali command pattern for keystore2john", "source": "kali_tools_full", "tags": ["keystore2john"], "usage": "keystore2john -h"}
+{"category": "kali", "command": "kirbi2john -h", "description": "Kali command pattern for kirbi2john", "source": "kali_tools_full", "tags": ["kirbi2john"], "usage": "kirbi2john -h"}
+{"category": "kali", "command": "known_hosts2john", "description": "Kali command pattern for known_hosts2john", "source": "kali_tools_full", "tags": ["known_hosts2john"], "usage": "known_hosts2john"}
+{"category": "kali", "command": "krb2john", "description": "Kali command pattern for krb2john", "source": "kali_tools_full", "tags": ["krb2john"], "usage": "krb2john"}
+{"category": "kali", "command": "kwallet2john", "description": "Kali command pattern for kwallet2john", "source": "kali_tools_full", "tags": ["kwallet2john"], "usage": "kwallet2john"}
+{"category": "kali", "command": "lastpass2john", "description": "Kali command pattern for lastpass2john", "source": "kali_tools_full", "tags": ["lastpass2john"], "usage": "lastpass2john"}
+{"category": "kali", "command": "ldif2john", "description": "Kali command pattern for ldif2john", "source": "kali_tools_full", "tags": ["ldif2john"], "usage": "ldif2john"}
+{"category": "kali", "command": "libreoffice2john", "description": "Kali command pattern for libreoffice2john", "source": "kali_tools_full", "tags": ["libreoffice2john"], "usage": "libreoffice2john"}
+{"category": "kali", "command": "lion2john", "description": "Kali command pattern for lion2john", "source": "kali_tools_full", "tags": ["lion2john"], "usage": "lion2john"}
+{"category": "kali", "command": "lotus2john", "description": "Kali command pattern for lotus2john", "source": "kali_tools_full", "tags": ["lotus2john"], "usage": "lotus2john"}
+{"category": "kali", "command": "luks2john", "description": "Kali command pattern for luks2john", "source": "kali_tools_full", "tags": ["luks2john"], "usage": "luks2john"}
+{"category": "kali", "command": "mac2john -h", "description": "Kali command pattern for mac2john", "source": "kali_tools_full", "tags": ["mac2john"], "usage": "mac2john -h"}
+{"category": "kali", "command": "mailer", "description": "Kali command pattern for mailer", "source": "kali_tools_full", "tags": ["mailer"], "usage": "mailer"}
+{"category": "kali", "command": "mcafee_epo2john", "description": "Kali command pattern for mcafee_epo2john", "source": "kali_tools_full", "tags": ["mcafee_epo2john"], "usage": "mcafee_epo2john"}
+{"category": "kali", "command": "mkvcalcproba", "description": "Kali command pattern for mkvcalcproba", "source": "kali_tools_full", "tags": ["mkvcalcproba"], "usage": "mkvcalcproba"}
+{"category": "kali", "command": "monero2john", "description": "Kali command pattern for monero2john", "source": "kali_tools_full", "tags": ["monero2john"], "usage": "monero2john"}
+{"category": "kali", "command": "money2john", "description": "Kali command pattern for money2john", "source": "kali_tools_full", "tags": ["money2john"], "usage": "money2john"}
+{"category": "kali", "command": "mosquitto2john -h", "description": "Kali command pattern for mosquitto2john", "source": "kali_tools_full", "tags": ["mosquitto2john"], "usage": "mosquitto2john -h"}
+{"category": "kali", "command": "mozilla2john", "description": "Kali command pattern for mozilla2john", "source": "kali_tools_full", "tags": ["mozilla2john"], "usage": "mozilla2john"}
+{"category": "kali", "command": "multibit2john", "description": "Kali command pattern for multibit2john", "source": "kali_tools_full", "tags": ["multibit2john"], "usage": "multibit2john"}
+{"category": "kali", "command": "neo2john", "description": "Kali command pattern for neo2john", "source": "kali_tools_full", "tags": ["neo2john"], "usage": "neo2john"}
+{"category": "kali", "command": "office2john", "description": "Kali command pattern for office2john", "source": "kali_tools_full", "tags": ["office2john"], "usage": "office2john"}
+{"category": "kali", "command": "openbsd_softraid2john", "description": "Kali command pattern for openbsd_softraid2john", "source": "kali_tools_full", "tags": ["openbsd_softraid2john"], "usage": "openbsd_softraid2john"}
+{"category": "kali", "command": "openssl2john -h", "description": "Kali command pattern for openssl2john", "source": "kali_tools_full", "tags": ["openssl2john"], "usage": "openssl2john -h"}
+{"category": "kali", "command": "padlock2john", "description": "Kali command pattern for padlock2john", "source": "kali_tools_full", "tags": ["padlock2john"], "usage": "padlock2john"}
+{"category": "kali", "command": "pcap2john", "description": "Kali command pattern for pcap2john", "source": "kali_tools_full", "tags": ["pcap2john"], "usage": "pcap2john"}
+{"category": "kali", "command": "pdf2john --help", "description": "Kali command pattern for pdf2john", "source": "kali_tools_full", "tags": ["pdf2john"], "usage": "pdf2john --help"}
+{"category": "kali", "command": "pem2john", "description": "Kali command pattern for pem2john", "source": "kali_tools_full", "tags": ["pem2john"], "usage": "pem2john"}
+{"category": "kali", "command": "pfx2john", "description": "Kali command pattern for pfx2john", "source": "kali_tools_full", "tags": ["pfx2john"], "usage": "pfx2john"}
+{"category": "kali", "command": "pgpdisk2john", "description": "Kali command pattern for pgpdisk2john", "source": "kali_tools_full", "tags": ["pgpdisk2john"], "usage": "pgpdisk2john"}
+{"category": "kali", "command": "pgpsda2john", "description": "Kali command pattern for pgpsda2john", "source": "kali_tools_full", "tags": ["pgpsda2john"], "usage": "pgpsda2john"}
+{"category": "kali", "command": "pgpwde2john", "description": "Kali command pattern for pgpwde2john", "source": "kali_tools_full", "tags": ["pgpwde2john"], "usage": "pgpwde2john"}
+{"category": "kali", "command": "prosody2john", "description": "Kali command pattern for prosody2john", "source": "kali_tools_full", "tags": ["prosody2john"], "usage": "prosody2john"}
+{"category": "kali", "command": "ps_token2john -h", "description": "Kali command pattern for ps_token2john", "source": "kali_tools_full", "tags": ["ps_token2john"], "usage": "ps_token2john -h"}
+{"category": "kali", "command": "pse2john", "description": "Kali command pattern for pse2john", "source": "kali_tools_full", "tags": ["pse2john"], "usage": "pse2john"}
+{"category": "kali", "command": "putty2john", "description": "Kali command pattern for putty2john", "source": "kali_tools_full", "tags": ["putty2john"], "usage": "putty2john"}
+{"category": "kali", "command": "pwsafe2john", "description": "Kali command pattern for pwsafe2john", "source": "kali_tools_full", "tags": ["pwsafe2john"], "usage": "pwsafe2john"}
+{"category": "kali", "command": "racf2john", "description": "Kali command pattern for racf2john", "source": "kali_tools_full", "tags": ["racf2john"], "usage": "racf2john"}
+{"category": "kali", "command": "radius2john", "description": "Kali command pattern for radius2john", "source": "kali_tools_full", "tags": ["radius2john"], "usage": "radius2john"}
+{"category": "kali", "command": "rar2john -h", "description": "Kali command pattern for rar2john", "source": "kali_tools_full", "tags": ["rar2john"], "usage": "rar2john -h"}
+{"category": "kali", "command": "raw2dyna", "description": "Kali command pattern for raw2dyna", "source": "kali_tools_full", "tags": ["raw2dyna"], "usage": "raw2dyna"}
+{"category": "kali", "command": "restic2john", "description": "Kali command pattern for restic2john", "source": "kali_tools_full", "tags": ["restic2john"], "usage": "restic2john"}
+{"category": "kali", "command": "sap2john", "description": "Kali command pattern for sap2john", "source": "kali_tools_full", "tags": ["sap2john"], "usage": "sap2john"}
+{"category": "kali", "command": "sense2john", "description": "Kali command pattern for sense2john", "source": "kali_tools_full", "tags": ["sense2john"], "usage": "sense2john"}
+{"category": "kali", "command": "signal2john", "description": "Kali command pattern for signal2john", "source": "kali_tools_full", "tags": ["signal2john"], "usage": "signal2john"}
+{"category": "kali", "command": "sipdump", "description": "Kali command pattern for sipdump", "source": "kali_tools_full", "tags": ["sipdump"], "usage": "sipdump"}
+{"category": "kali", "command": "sipdump2john", "description": "Kali command pattern for sipdump2john", "source": "kali_tools_full", "tags": ["sipdump2john"], "usage": "sipdump2john"}
+{"category": "kali", "command": "ssh2john -h", "description": "Kali command pattern for ssh2john", "source": "kali_tools_full", "tags": ["ssh2john"], "usage": "ssh2john -h"}
+{"category": "kali", "command": "sspr2john -h", "description": "Kali command pattern for sspr2john", "source": "kali_tools_full", "tags": ["sspr2john"], "usage": "sspr2john -h"}
+{"category": "kali", "command": "staroffice2john", "description": "Kali command pattern for staroffice2john", "source": "kali_tools_full", "tags": ["staroffice2john"], "usage": "staroffice2john"}
+{"category": "kali", "command": "strip2john", "description": "Kali command pattern for strip2john", "source": "kali_tools_full", "tags": ["strip2john"], "usage": "strip2john"}
+{"category": "kali", "command": "telegram2john", "description": "Kali command pattern for telegram2john", "source": "kali_tools_full", "tags": ["telegram2john"], "usage": "telegram2john"}
+{"category": "kali", "command": "tezos2john -h", "description": "Kali command pattern for tezos2john", "source": "kali_tools_full", "tags": ["tezos2john"], "usage": "tezos2john -h"}
+{"category": "kali", "command": "tgtsnarf --help", "description": "Kali command pattern for tgtsnarf", "source": "kali_tools_full", "tags": ["tgtsnarf"], "usage": "tgtsnarf --help"}
+{"category": "kali", "command": "truecrypt2john -h", "description": "Kali command pattern for truecrypt2john", "source": "kali_tools_full", "tags": ["truecrypt2john"], "usage": "truecrypt2john -h"}
+{"category": "kali", "command": "uaf2john", "description": "Kali command pattern for uaf2john", "source": "kali_tools_full", "tags": ["uaf2john"], "usage": "uaf2john"}
+{"category": "kali", "command": "unafs -h", "description": "Kali command pattern for unafs", "source": "kali_tools_full", "tags": ["unafs"], "usage": "unafs -h"}
+{"category": "kali", "command": "undrop", "description": "Kali command pattern for undrop", "source": "kali_tools_full", "tags": ["undrop"], "usage": "undrop"}
+{"category": "kali", "command": "unique", "description": "Kali command pattern for unique", "source": "kali_tools_full", "tags": ["unique"], "usage": "unique"}
+{"category": "kali", "command": "unique -v -inp=allwords.txt uniques.txt", "description": "Kali command pattern for unique", "source": "kali_tools_full", "tags": ["unique"], "usage": "unique -v -inp=allwords.txt uniques.txt"}
+{"category": "kali", "command": "unshadow -h", "description": "Kali command pattern for unshadow", "source": "kali_tools_full", "tags": ["unshadow"], "usage": "unshadow -h"}
+{"category": "kali", "command": "vdi2john", "description": "Kali command pattern for vdi2john", "source": "kali_tools_full", "tags": ["vdi2john"], "usage": "vdi2john"}
+{"category": "kali", "command": "vmx2john", "description": "Kali command pattern for vmx2john", "source": "kali_tools_full", "tags": ["vmx2john"], "usage": "vmx2john"}
+{"category": "kali", "command": "vncpcap2john", "description": "Kali command pattern for vncpcap2john", "source": "kali_tools_full", "tags": ["vncpcap2john"], "usage": "vncpcap2john"}
+{"category": "kali", "command": "wpapcap2john -h", "description": "Kali command pattern for wpapcap2john", "source": "kali_tools_full", "tags": ["wpapcap2john"], "usage": "wpapcap2john -h"}
+{"category": "kali", "command": "zed2john", "description": "Kali command pattern for zed2john", "source": "kali_tools_full", "tags": ["zed2john"], "usage": "zed2john"}
+{"category": "kali", "command": "zip2john -h", "description": "Kali command pattern for zip2john", "source": "kali_tools_full", "tags": ["zip2john"], "usage": "zip2john -h"}
+{"category": "kali", "command": "legion -h", "description": "Kali command pattern for legion", "source": "kali_tools_full", "tags": ["legion"], "usage": "legion -h"}
+{"category": "kali", "command": "macchanger -h", "description": "Kali command pattern for macchanger", "source": "kali_tools_full", "tags": ["macchanger"], "usage": "macchanger -h"}
+{"category": "kali", "command": "maltego -h", "description": "Kali command pattern for maltego", "source": "kali_tools_full", "tags": ["maltego"], "usage": "maltego -h"}
+{"category": "kali", "command": "masscan -p22,80,445 192.168.1.0/24", "description": "Kali command pattern for masscan", "source": "kali_tools_full", "tags": ["masscan"], "usage": "masscan -p22,80,445 192.168.1.0/24"}
+{"category": "kali", "command": "masscan --help", "description": "Kali command pattern for masscan", "source": "kali_tools_full", "tags": ["masscan"], "usage": "masscan --help"}
+{"category": "kali", "command": "medusa -h", "description": "Kali command pattern for medusa", "source": "kali_tools_full", "tags": ["medusa"], "usage": "medusa -h"}
+{"category": "kali", "command": "metasploit-framework", "description": "Kali command pattern for metasploit-framework", "source": "kali_tools_full", "tags": ["metasploit-framework"], "usage": "metasploit-framework"}
+{"category": "kali", "command": "msf-egghunter -h", "description": "Kali command pattern for msf-egghunter", "source": "kali_tools_full", "tags": ["msf-egghunter"], "usage": "msf-egghunter -h"}
+{"category": "kali", "command": "msf-exe2vba -h", "description": "Kali command pattern for msf-exe2vba", "source": "kali_tools_full", "tags": ["msf-exe2vba"], "usage": "msf-exe2vba -h"}
+{"category": "kali", "command": "msf-exe2vbs -h", "description": "Kali command pattern for msf-exe2vbs", "source": "kali_tools_full", "tags": ["msf-exe2vbs"], "usage": "msf-exe2vbs -h"}
+{"category": "kali", "command": "msf-find_badchars -h", "description": "Kali command pattern for msf-find_badchars", "source": "kali_tools_full", "tags": ["msf-find_badchars"], "usage": "msf-find_badchars -h"}
+{"category": "kali", "command": "msf-halflm_second -h", "description": "Kali command pattern for msf-halflm_second", "source": "kali_tools_full", "tags": ["msf-halflm_second"], "usage": "msf-halflm_second -h"}
+{"category": "kali", "command": "msf-hmac_sha1_crack -h", "description": "Kali command pattern for msf-hmac_sha1_crack", "source": "kali_tools_full", "tags": ["msf-hmac_sha1_crack"], "usage": "msf-hmac_sha1_crack -h"}
+{"category": "kali", "command": "msf-java_deserializer -h", "description": "Kali command pattern for msf-java_deserializer", "source": "kali_tools_full", "tags": ["msf-java_deserializer"], "usage": "msf-java_deserializer -h"}
+{"category": "kali", "command": "msf-jsobfu -h", "description": "Kali command pattern for msf-jsobfu", "source": "kali_tools_full", "tags": ["msf-jsobfu"], "usage": "msf-jsobfu -h"}
+{"category": "kali", "command": "msf-makeiplist", "description": "Kali command pattern for msf-makeiplist", "source": "kali_tools_full", "tags": ["msf-makeiplist"], "usage": "msf-makeiplist"}
+{"category": "kali", "command": "msf-md5_lookup -h", "description": "Kali command pattern for msf-md5_lookup", "source": "kali_tools_full", "tags": ["msf-md5_lookup"], "usage": "msf-md5_lookup -h"}
+{"category": "kali", "command": "msf-metasm_shell -h", "description": "Kali command pattern for msf-metasm_shell", "source": "kali_tools_full", "tags": ["msf-metasm_shell"], "usage": "msf-metasm_shell -h"}
+{"category": "kali", "command": "msf-msf_irb_shell -h", "description": "Kali command pattern for msf-msf_irb_shell", "source": "kali_tools_full", "tags": ["msf-msf_irb_shell"], "usage": "msf-msf_irb_shell -h"}
+{"category": "kali", "command": "msf-nasm_shell -h", "description": "Kali command pattern for msf-nasm_shell", "source": "kali_tools_full", "tags": ["msf-nasm_shell"], "usage": "msf-nasm_shell -h"}
+{"category": "kali", "command": "msf-pattern_create -h", "description": "Kali command pattern for msf-pattern_create", "source": "kali_tools_full", "tags": ["msf-pattern_create"], "usage": "msf-pattern_create -h"}
+{"category": "kali", "command": "msf-pattern_offset -h", "description": "Kali command pattern for msf-pattern_offset", "source": "kali_tools_full", "tags": ["msf-pattern_offset"], "usage": "msf-pattern_offset -h"}
+{"category": "kali", "command": "msf-pdf2xdp -h", "description": "Kali command pattern for msf-pdf2xdp", "source": "kali_tools_full", "tags": ["msf-pdf2xdp"], "usage": "msf-pdf2xdp -h"}
+{"category": "kali", "command": "msf-virustotal -h", "description": "Kali command pattern for msf-virustotal", "source": "kali_tools_full", "tags": ["msf-virustotal"], "usage": "msf-virustotal -h"}
+{"category": "kali", "command": "msfconsole -h", "description": "Kali command pattern for msfconsole", "source": "kali_tools_full", "tags": ["msfconsole"], "usage": "msfconsole -h"}
+{"category": "kali", "command": "msfd -h", "description": "Kali command pattern for msfd", "source": "kali_tools_full", "tags": ["msfd"], "usage": "msfd -h"}
+{"category": "kali", "command": "msfdb -h", "description": "Kali command pattern for msfdb", "source": "kali_tools_full", "tags": ["msfdb"], "usage": "msfdb -h"}
+{"category": "kali", "command": "msfrpc -h", "description": "Kali command pattern for msfrpc", "source": "kali_tools_full", "tags": ["msfrpc"], "usage": "msfrpc -h"}
+{"category": "kali", "command": "msfrpcd -h", "description": "Kali command pattern for msfrpcd", "source": "kali_tools_full", "tags": ["msfrpcd"], "usage": "msfrpcd -h"}
+{"category": "kali", "command": "msfupdate -h", "description": "Kali command pattern for msfupdate", "source": "kali_tools_full", "tags": ["msfupdate"], "usage": "msfupdate -h"}
+{"category": "kali", "command": "msfvenom -h", "description": "Kali command pattern for msfvenom", "source": "kali_tools_full", "tags": ["msfvenom"], "usage": "msfvenom -h"}
+{"category": "kali", "command": "mimikatz -h", "description": "Kali command pattern for mimikatz", "source": "kali_tools_full", "tags": ["mimikatz"], "usage": "mimikatz -h"}
+{"category": "kali", "command": "mitm6 -h", "description": "Kali command pattern for mitm6", "source": "kali_tools_full", "tags": ["mitm6"], "usage": "mitm6 -h"}
+{"category": "kali", "command": "netcat", "description": "Kali command pattern for netcat", "source": "kali_tools_full", "tags": ["netcat"], "usage": "netcat"}
+{"category": "kali", "command": "nctraditional", "description": "Kali command pattern for nctraditional", "source": "kali_tools_full", "tags": ["nctraditional"], "usage": "nctraditional"}
+{"category": "kali", "command": "netcat-traditional", "description": "Kali command pattern for netcat-traditional", "source": "kali_tools_full", "tags": ["netcat-traditional"], "usage": "netcat-traditional"}
+{"category": "kali", "command": "netdiscover --help", "description": "Kali command pattern for netdiscover", "source": "kali_tools_full", "tags": ["netdiscover"], "usage": "netdiscover --help"}
+{"category": "kali", "command": "netexec -h", "description": "Kali command pattern for netexec", "source": "kali_tools_full", "tags": ["netexec"], "usage": "netexec -h"}
+{"category": "kali", "command": "netexec-1", "description": "Kali command pattern for netexec-1", "source": "kali_tools_full", "tags": ["netexec-1"], "usage": "netexec-1"}
+{"category": "kali", "command": "nxc -h", "description": "Kali command pattern for nxc", "source": "kali_tools_full", "tags": ["nxc"], "usage": "nxc -h"}
+{"category": "kali", "command": "nxcdb -h", "description": "Kali command pattern for nxcdb", "source": "kali_tools_full", "tags": ["nxcdb"], "usage": "nxcdb -h"}
+{"category": "kali", "command": "nikto -Display 1234EP -o report.html -Format htm -Tuning 123bde -host 192.168.0.102", "description": "Kali command pattern for nikto", "source": "kali_tools_full", "tags": ["nikto"], "usage": "nikto -Display 1234EP -o report.html -Format htm -Tuning 123bde -host 192.168.0.102"}
+{"category": "kali", "command": "nikto -h", "description": "Kali command pattern for nikto", "source": "kali_tools_full", "tags": ["nikto"], "usage": "nikto -h"}
+{"category": "kali", "command": "nikto-1", "description": "Kali command pattern for nikto-1", "source": "kali_tools_full", "tags": ["nikto-1"], "usage": "nikto-1"}
+{"category": "kali", "command": "replay -h", "description": "Kali command pattern for replay", "source": "kali_tools_full", "tags": ["replay"], "usage": "replay -h"}
+{"category": "kali", "command": "nmap -v -A -sV 192.168.1.1", "description": "Kali command pattern for nmap", "source": "kali_tools_full", "tags": ["nmap"], "usage": "nmap -v -A -sV 192.168.1.1"}
+{"category": "kali", "command": "nmap -h", "description": "Kali command pattern for nmap", "source": "kali_tools_full", "tags": ["nmap"], "usage": "nmap -h"}
+{"category": "kali", "command": "ncat -v --exec \"/bin/bash\" --allow 192.168.1.123 -l 4444 --keep-open", "description": "Kali command pattern for ncat", "source": "kali_tools_full", "tags": ["ncat"], "usage": "ncat -v --exec \"/bin/bash\" --allow 192.168.1.123 -l 4444 --keep-open"}
+{"category": "kali", "command": "ncat -h", "description": "Kali command pattern for ncat", "source": "kali_tools_full", "tags": ["ncat"], "usage": "ncat -h"}
+{"category": "kali", "command": "ncat-1", "description": "Kali command pattern for ncat-1", "source": "kali_tools_full", "tags": ["ncat-1"], "usage": "ncat-1"}
+{"category": "kali", "command": "ndiff yesterday.xml today.xml", "description": "Kali command pattern for ndiff", "source": "kali_tools_full", "tags": ["ndiff"], "usage": "ndiff yesterday.xml today.xml"}
+{"category": "kali", "command": "ndiff -h", "description": "Kali command pattern for ndiff", "source": "kali_tools_full", "tags": ["ndiff"], "usage": "ndiff -h"}
+{"category": "kali", "command": "ndiff-1", "description": "Kali command pattern for ndiff-1", "source": "kali_tools_full", "tags": ["ndiff-1"], "usage": "ndiff-1"}
+{"category": "kali", "command": "nmap-1", "description": "Kali command pattern for nmap-1", "source": "kali_tools_full", "tags": ["nmap-1"], "usage": "nmap-1"}
+{"category": "kali", "command": "nmap-common", "description": "Kali command pattern for nmap-common", "source": "kali_tools_full", "tags": ["nmap-common"], "usage": "nmap-common"}
+{"category": "kali", "command": "nping --tcp -p 22 --flags syn --ttl 2 192.168.1.1", "description": "Kali command pattern for nping", "source": "kali_tools_full", "tags": ["nping"], "usage": "nping --tcp -p 22 --flags syn --ttl 2 192.168.1.1"}
+{"category": "kali", "command": "nping -h", "description": "Kali command pattern for nping", "source": "kali_tools_full", "tags": ["nping"], "usage": "nping -h"}
+{"category": "kali", "command": "zenmap -h", "description": "Kali command pattern for zenmap", "source": "kali_tools_full", "tags": ["zenmap"], "usage": "zenmap -h"}
+{"category": "kali", "command": "zenmap-1", "description": "Kali command pattern for zenmap-1", "source": "kali_tools_full", "tags": ["zenmap-1"], "usage": "zenmap-1"}
+{"category": "kali", "command": "nuclei -h", "description": "Kali command pattern for nuclei", "source": "kali_tools_full", "tags": ["nuclei"], "usage": "nuclei -h"}
+{"category": "kali", "command": "PowerShell instance 1", "description": "Kali command pattern for powershell", "source": "kali_tools_full", "tags": ["powershell"], "usage": "PowerShell instance 1"}
+{"category": "kali", "command": "PowerShell instance 2", "description": "Kali command pattern for powershell", "source": "kali_tools_full", "tags": ["powershell"], "usage": "PowerShell instance 2"}
+{"category": "kali", "command": "pwsh -h", "description": "Kali command pattern for pwsh", "source": "kali_tools_full", "tags": ["pwsh"], "usage": "pwsh -h"}
+{"category": "kali", "command": "pwsh-1", "description": "Kali command pattern for pwsh-1", "source": "kali_tools_full", "tags": ["pwsh-1"], "usage": "pwsh-1"}
+{"category": "kali", "command": "reaver -i wlan0mon -b E0:3F:49:6A:57:78 -v", "description": "Kali command pattern for reaver", "source": "kali_tools_full", "tags": ["reaver"], "usage": "reaver -i wlan0mon -b E0:3F:49:6A:57:78 -v"}
+{"category": "kali", "command": "reaver -h", "description": "Kali command pattern for reaver", "source": "kali_tools_full", "tags": ["reaver"], "usage": "reaver -h"}
+{"category": "kali", "command": "reaver-1", "description": "Kali command pattern for reaver-1", "source": "kali_tools_full", "tags": ["reaver-1"], "usage": "reaver-1"}
+{"category": "kali", "command": "wash -i wlan0mon -c 6 -C", "description": "Kali command pattern for wash", "source": "kali_tools_full", "tags": ["wash"], "usage": "wash -i wlan0mon -c 6 -C"}
+{"category": "kali", "command": "wash -h", "description": "Kali command pattern for wash", "source": "kali_tools_full", "tags": ["wash"], "usage": "wash -h"}
+{"category": "kali", "command": "recon-ng", "description": "Kali command pattern for recon-ng", "source": "kali_tools_full", "tags": ["recon-ng"], "usage": "recon-ng"}
+{"category": "kali", "command": "recon-ng -h", "description": "Kali command pattern for recon-ng", "source": "kali_tools_full", "tags": ["recon-ng"], "usage": "recon-ng -h"}
+{"category": "kali", "command": "recon-cli -h", "description": "Kali command pattern for recon-cli", "source": "kali_tools_full", "tags": ["recon-cli"], "usage": "recon-cli -h"}
+{"category": "kali", "command": "recon-ng-1", "description": "Kali command pattern for recon-ng-1", "source": "kali_tools_full", "tags": ["recon-ng-1"], "usage": "recon-ng-1"}
+{"category": "kali", "command": "recon-web -h", "description": "Kali command pattern for recon-web", "source": "kali_tools_full", "tags": ["recon-web"], "usage": "recon-web -h"}
+{"category": "kali", "command": "responder -i 192.168.1.202 -w On -r On -f On", "description": "Kali command pattern for responder", "source": "kali_tools_full", "tags": ["responder"], "usage": "responder -i 192.168.1.202 -w On -r On -f On"}
+{"category": "kali", "command": "responder -h", "description": "Kali command pattern for responder", "source": "kali_tools_full", "tags": ["responder"], "usage": "responder -h"}
+{"category": "kali", "command": "responder-1", "description": "Kali command pattern for responder-1", "source": "kali_tools_full", "tags": ["responder-1"], "usage": "responder-1"}
+{"category": "kali", "command": "responder-browserlistener", "description": "Kali command pattern for responder-browserlistener", "source": "kali_tools_full", "tags": ["responder-browserlistener"], "usage": "responder-browserlistener"}
+{"category": "kali", "command": "responder-dhcp_auto", "description": "Kali command pattern for responder-dhcp_auto", "source": "kali_tools_full", "tags": ["responder-dhcp_auto"], "usage": "responder-dhcp_auto"}
+{"category": "kali", "command": "responder-findsqlsrv", "description": "Kali command pattern for responder-findsqlsrv", "source": "kali_tools_full", "tags": ["responder-findsqlsrv"], "usage": "responder-findsqlsrv"}
+{"category": "kali", "command": "responder-Icmp-Redirect -h", "description": "Kali command pattern for responder-icmp-redirect", "source": "kali_tools_full", "tags": ["responder-icmp-redirect"], "usage": "responder-Icmp-Redirect -h"}
+{"category": "kali", "command": "responder-MultiRelay -h", "description": "Kali command pattern for responder-multirelay", "source": "kali_tools_full", "tags": ["responder-multirelay"], "usage": "responder-MultiRelay -h"}
+{"category": "kali", "command": "responder-RunFinger -h", "description": "Kali command pattern for responder-runfinger", "source": "kali_tools_full", "tags": ["responder-runfinger"], "usage": "responder-RunFinger -h"}
+{"category": "kali", "command": "rubeus -h", "description": "Kali command pattern for rubeus", "source": "kali_tools_full", "tags": ["rubeus"], "usage": "rubeus -h"}
+{"category": "kali", "command": "sara -h", "description": "Kali command pattern for sara", "source": "kali_tools_full", "tags": ["sara"], "usage": "sara -h"}
+{"category": "kali", "command": "scapy -h", "description": "Kali command pattern for scapy", "source": "kali_tools_full", "tags": ["scapy"], "usage": "scapy -h"}
+{"category": "kali", "command": "python3-scapy", "description": "Kali command pattern for python3-scapy", "source": "kali_tools_full", "tags": ["python3-scapy"], "usage": "python3-scapy"}
+{"category": "kali", "command": "scapy3 -h", "description": "Kali command pattern for scapy3", "source": "kali_tools_full", "tags": ["scapy3"], "usage": "scapy3 -h"}
+{"category": "kali", "command": "set", "description": "Kali command pattern for set", "source": "kali_tools_full", "tags": ["set"], "usage": "set"}
+{"category": "kali", "command": "se-toolkit -h", "description": "Kali command pattern for se-toolkit", "source": "kali_tools_full", "tags": ["se-toolkit"], "usage": "se-toolkit -h"}
+{"category": "kali", "command": "setoolkit", "description": "Kali command pattern for setoolkit", "source": "kali_tools_full", "tags": ["setoolkit"], "usage": "setoolkit"}
+{"category": "kali", "command": "setoolkit -h", "description": "Kali command pattern for setoolkit", "source": "kali_tools_full", "tags": ["setoolkit"], "usage": "setoolkit -h"}
+{"category": "kali", "command": "sharphound -h", "description": "Kali command pattern for sharphound", "source": "kali_tools_full", "tags": ["sharphound"], "usage": "sharphound -h"}
+{"category": "kali", "command": "sherlock -h", "description": "Kali command pattern for sherlock", "source": "kali_tools_full", "tags": ["sherlock"], "usage": "sherlock -h"}
+{"category": "kali", "command": "smtp-user-enum -M VRFY -u root -t 192.168.1.25", "description": "Kali command pattern for smtp-user-enum", "source": "kali_tools_full", "tags": ["smtp-user-enum"], "usage": "smtp-user-enum -M VRFY -u root -t 192.168.1.25"}
+{"category": "kali", "command": "smtp-user-enum -h", "description": "Kali command pattern for smtp-user-enum", "source": "kali_tools_full", "tags": ["smtp-user-enum"], "usage": "smtp-user-enum -h"}
+{"category": "kali", "command": "snort -h", "description": "Kali command pattern for snort", "source": "kali_tools_full", "tags": ["snort"], "usage": "snort -h"}
+{"category": "kali", "command": "appid_detector_buildersh", "description": "Kali command pattern for appid_detector_buildersh", "source": "kali_tools_full", "tags": ["appid_detector_buildersh"], "usage": "appid_detector_buildersh"}
+{"category": "kali", "command": "snort-1", "description": "Kali command pattern for snort-1", "source": "kali_tools_full", "tags": ["snort-1"], "usage": "snort-1"}
+{"category": "kali", "command": "snort-common", "description": "Kali command pattern for snort-common", "source": "kali_tools_full", "tags": ["snort-common"], "usage": "snort-common"}
+{"category": "kali", "command": "snort-common-libraries", "description": "Kali command pattern for snort-common-libraries", "source": "kali_tools_full", "tags": ["snort-common-libraries"], "usage": "snort-common-libraries"}
+{"category": "kali", "command": "snort-doc", "description": "Kali command pattern for snort-doc", "source": "kali_tools_full", "tags": ["snort-doc"], "usage": "snort-doc"}
+{"category": "kali", "command": "snort-rules-default", "description": "Kali command pattern for snort-rules-default", "source": "kali_tools_full", "tags": ["snort-rules-default"], "usage": "snort-rules-default"}
+{"category": "kali", "command": "snort2lua -h", "description": "Kali command pattern for snort2lua", "source": "kali_tools_full", "tags": ["snort2lua"], "usage": "snort2lua -h"}
+{"category": "kali", "command": "u2boat", "description": "Kali command pattern for u2boat", "source": "kali_tools_full", "tags": ["u2boat"], "usage": "u2boat"}
+{"category": "kali", "command": "u2spewfoo", "description": "Kali command pattern for u2spewfoo", "source": "kali_tools_full", "tags": ["u2spewfoo"], "usage": "u2spewfoo"}
+{"category": "kali", "command": "socat -h", "description": "Kali command pattern for socat", "source": "kali_tools_full", "tags": ["socat"], "usage": "socat -h"}
+{"category": "kali", "command": "filan -h", "description": "Kali command pattern for filan", "source": "kali_tools_full", "tags": ["filan"], "usage": "filan -h"}
+{"category": "kali", "command": "procan -h", "description": "Kali command pattern for procan", "source": "kali_tools_full", "tags": ["procan"], "usage": "procan -h"}
+{"category": "kali", "command": "socat-1", "description": "Kali command pattern for socat-1", "source": "kali_tools_full", "tags": ["socat-1"], "usage": "socat-1"}
+{"category": "kali", "command": "socat-brokersh", "description": "Kali command pattern for socat-brokersh", "source": "kali_tools_full", "tags": ["socat-brokersh"], "usage": "socat-brokersh"}
+{"category": "kali", "command": "socat-chainsh", "description": "Kali command pattern for socat-chainsh", "source": "kali_tools_full", "tags": ["socat-chainsh"], "usage": "socat-chainsh"}
+{"category": "kali", "command": "socat-muxsh", "description": "Kali command pattern for socat-muxsh", "source": "kali_tools_full", "tags": ["socat-muxsh"], "usage": "socat-muxsh"}
+{"category": "kali", "command": "socat1 -h", "description": "Kali command pattern for socat1", "source": "kali_tools_full", "tags": ["socat1"], "usage": "socat1 -h"}
+{"category": "kali", "command": "spiderfoot -h", "description": "Kali command pattern for spiderfoot", "source": "kali_tools_full", "tags": ["spiderfoot"], "usage": "spiderfoot -h"}
+{"category": "kali", "command": "spiderfoot-1", "description": "Kali command pattern for spiderfoot-1", "source": "kali_tools_full", "tags": ["spiderfoot-1"], "usage": "spiderfoot-1"}
+{"category": "kali", "command": "spiderfoot-cli -h", "description": "Kali command pattern for spiderfoot-cli", "source": "kali_tools_full", "tags": ["spiderfoot-cli"], "usage": "spiderfoot-cli -h"}
+{"category": "kali", "command": "spike", "description": "Kali command pattern for spike", "source": "kali_tools_full", "tags": ["spike"], "usage": "spike"}
+{"category": "kali", "command": "citrix -h", "description": "Kali command pattern for citrix", "source": "kali_tools_full", "tags": ["citrix"], "usage": "citrix -h"}
+{"category": "kali", "command": "closed_source_web_server_fuzz -h", "description": "Kali command pattern for closed_source_web_server_fuzz", "source": "kali_tools_full", "tags": ["closed_source_web_server_fuzz"], "usage": "closed_source_web_server_fuzz -h"}
+{"category": "kali", "command": "dceoversmb -h", "description": "Kali command pattern for dceoversmb", "source": "kali_tools_full", "tags": ["dceoversmb"], "usage": "dceoversmb -h"}
+{"category": "kali", "command": "dltest -h", "description": "Kali command pattern for dltest", "source": "kali_tools_full", "tags": ["dltest"], "usage": "dltest -h"}
+{"category": "kali", "command": "do_post -h", "description": "Kali command pattern for do_post", "source": "kali_tools_full", "tags": ["do_post"], "usage": "do_post -h"}
+{"category": "kali", "command": "generic_chunked -h", "description": "Kali command pattern for generic_chunked", "source": "kali_tools_full", "tags": ["generic_chunked"], "usage": "generic_chunked -h"}
+{"category": "kali", "command": "generic_listen_tcp -h", "description": "Kali command pattern for generic_listen_tcp", "source": "kali_tools_full", "tags": ["generic_listen_tcp"], "usage": "generic_listen_tcp -h"}
+{"category": "kali", "command": "generic_send_tcp -h", "description": "Kali command pattern for generic_send_tcp", "source": "kali_tools_full", "tags": ["generic_send_tcp"], "usage": "generic_send_tcp -h"}
+{"category": "kali", "command": "generic_send_udp -h", "description": "Kali command pattern for generic_send_udp", "source": "kali_tools_full", "tags": ["generic_send_udp"], "usage": "generic_send_udp -h"}
+{"category": "kali", "command": "generic_web_server_fuzz -h", "description": "Kali command pattern for generic_web_server_fuzz", "source": "kali_tools_full", "tags": ["generic_web_server_fuzz"], "usage": "generic_web_server_fuzz -h"}
+{"category": "kali", "command": "generic_web_server_fuzz2 -h", "description": "Kali command pattern for generic_web_server_fuzz2", "source": "kali_tools_full", "tags": ["generic_web_server_fuzz2"], "usage": "generic_web_server_fuzz2 -h"}
+{"category": "kali", "command": "gopherd", "description": "Kali command pattern for gopherd", "source": "kali_tools_full", "tags": ["gopherd"], "usage": "gopherd"}
+{"category": "kali", "command": "halflife -h", "description": "Kali command pattern for halflife", "source": "kali_tools_full", "tags": ["halflife"], "usage": "halflife -h"}
+{"category": "kali", "command": "line_send_tcp -h", "description": "Kali command pattern for line_send_tcp", "source": "kali_tools_full", "tags": ["line_send_tcp"], "usage": "line_send_tcp -h"}
+{"category": "kali", "command": "msrpcfuzz -h", "description": "Kali command pattern for msrpcfuzz", "source": "kali_tools_full", "tags": ["msrpcfuzz"], "usage": "msrpcfuzz -h"}
+{"category": "kali", "command": "msrpcfuzz_udp -h", "description": "Kali command pattern for msrpcfuzz_udp", "source": "kali_tools_full", "tags": ["msrpcfuzz_udp"], "usage": "msrpcfuzz_udp -h"}
+{"category": "kali", "command": "ntlm2 -h", "description": "Kali command pattern for ntlm2", "source": "kali_tools_full", "tags": ["ntlm2"], "usage": "ntlm2 -h"}
+{"category": "kali", "command": "ntlm_brute -h", "description": "Kali command pattern for ntlm_brute", "source": "kali_tools_full", "tags": ["ntlm_brute"], "usage": "ntlm_brute -h"}
+{"category": "kali", "command": "pmspike", "description": "Kali command pattern for pmspike", "source": "kali_tools_full", "tags": ["pmspike"], "usage": "pmspike"}
+{"category": "kali", "command": "post_fuzz -h", "description": "Kali command pattern for post_fuzz", "source": "kali_tools_full", "tags": ["post_fuzz"], "usage": "post_fuzz -h"}
+{"category": "kali", "command": "post_spike -h", "description": "Kali command pattern for post_spike", "source": "kali_tools_full", "tags": ["post_spike"], "usage": "post_spike -h"}
+{"category": "kali", "command": "quake -h", "description": "Kali command pattern for quake", "source": "kali_tools_full", "tags": ["quake"], "usage": "quake -h"}
+{"category": "kali", "command": "quakeserver -h", "description": "Kali command pattern for quakeserver", "source": "kali_tools_full", "tags": ["quakeserver"], "usage": "quakeserver -h"}
+{"category": "kali", "command": "sendmsrpc -h", "description": "Kali command pattern for sendmsrpc", "source": "kali_tools_full", "tags": ["sendmsrpc"], "usage": "sendmsrpc -h"}
+{"category": "kali", "command": "ss_spike -h", "description": "Kali command pattern for ss_spike", "source": "kali_tools_full", "tags": ["ss_spike"], "usage": "ss_spike -h"}
+{"category": "kali", "command": "statd_spike -h", "description": "Kali command pattern for statd_spike", "source": "kali_tools_full", "tags": ["statd_spike"], "usage": "statd_spike -h"}
+{"category": "kali", "command": "sunrpcfuzz -h", "description": "Kali command pattern for sunrpcfuzz", "source": "kali_tools_full", "tags": ["sunrpcfuzz"], "usage": "sunrpcfuzz -h"}
+{"category": "kali", "command": "webfuzz", "description": "Kali command pattern for webfuzz", "source": "kali_tools_full", "tags": ["webfuzz"], "usage": "webfuzz"}
+{"category": "kali", "command": "x11_spike -h", "description": "Kali command pattern for x11_spike", "source": "kali_tools_full", "tags": ["x11_spike"], "usage": "x11_spike -h"}
+{"category": "kali", "command": "sqlmap -u \"http://192.168.1.250/?p=1&forumaction=search\" --dbs", "description": "Kali command pattern for sqlmap", "source": "kali_tools_full", "tags": ["sqlmap"], "usage": "sqlmap -u \"http://192.168.1.250/?p=1&forumaction=search\" --dbs"}
+{"category": "kali", "command": "sqlmap -h", "description": "Kali command pattern for sqlmap", "source": "kali_tools_full", "tags": ["sqlmap"], "usage": "sqlmap -h"}
+{"category": "kali", "command": "sqlmap-1", "description": "Kali command pattern for sqlmap-1", "source": "kali_tools_full", "tags": ["sqlmap-1"], "usage": "sqlmap-1"}
+{"category": "kali", "command": "sqlmapapi -h", "description": "Kali command pattern for sqlmapapi", "source": "kali_tools_full", "tags": ["sqlmapapi"], "usage": "sqlmapapi -h"}
+{"category": "kali", "command": "sqlninja -m t -f /root/sqlninja.conf", "description": "Kali command pattern for sqlninja", "source": "kali_tools_full", "tags": ["sqlninja"], "usage": "sqlninja -m t -f /root/sqlninja.conf"}
+{"category": "kali", "command": "sqlninja --help", "description": "Kali command pattern for sqlninja", "source": "kali_tools_full", "tags": ["sqlninja"], "usage": "sqlninja --help"}
+{"category": "kali", "command": "sqlsus -g sqlsus.cfg", "description": "Kali command pattern for sqlsus", "source": "kali_tools_full", "tags": ["sqlsus"], "usage": "sqlsus -g sqlsus.cfg"}
+{"category": "kali", "command": "sqlsus sqlsus.cfg", "description": "Kali command pattern for sqlsus", "source": "kali_tools_full", "tags": ["sqlsus"], "usage": "sqlsus sqlsus.cfg"}
+{"category": "kali", "command": "sslscan -h", "description": "Kali command pattern for sslscan", "source": "kali_tools_full", "tags": ["sslscan"], "usage": "sslscan -h"}
+{"category": "kali", "command": "steghide --help", "description": "Kali command pattern for steghide", "source": "kali_tools_full", "tags": ["steghide"], "usage": "steghide --help"}
+{"category": "kali", "command": "steghide-1", "description": "Kali command pattern for steghide-1", "source": "kali_tools_full", "tags": ["steghide-1"], "usage": "steghide-1"}
+{"category": "kali", "command": "steghide-doc", "description": "Kali command pattern for steghide-doc", "source": "kali_tools_full", "tags": ["steghide-doc"], "usage": "steghide-doc"}
+{"category": "kali", "command": "stegosuite -h", "description": "Kali command pattern for stegosuite", "source": "kali_tools_full", "tags": ["stegosuite"], "usage": "stegosuite -h"}
+{"category": "kali", "command": "subfinder -h", "description": "Kali command pattern for subfinder", "source": "kali_tools_full", "tags": ["subfinder"], "usage": "subfinder -h"}
+{"category": "kali", "command": "sublist3r -d kali.org -t 3 -e bing", "description": "Kali command pattern for sublist3r", "source": "kali_tools_full", "tags": ["sublist3r"], "usage": "sublist3r -d kali.org -t 3 -e bing"}
+{"category": "kali", "command": "sublist3r -h", "description": "Kali command pattern for sublist3r", "source": "kali_tools_full", "tags": ["sublist3r"], "usage": "sublist3r -h"}
+{"category": "kali", "command": "tcpdump -h", "description": "Kali command pattern for tcpdump", "source": "kali_tools_full", "tags": ["tcpdump"], "usage": "tcpdump -h"}
+{"category": "kali", "command": "testdisk -h", "description": "Kali command pattern for testdisk", "source": "kali_tools_full", "tags": ["testdisk"], "usage": "testdisk -h"}
+{"category": "kali", "command": "fidentify -h", "description": "Kali command pattern for fidentify", "source": "kali_tools_full", "tags": ["fidentify"], "usage": "fidentify -h"}
+{"category": "kali", "command": "photorec -h", "description": "Kali command pattern for photorec", "source": "kali_tools_full", "tags": ["photorec"], "usage": "photorec -h"}
+{"category": "kali", "command": "testdisk-1", "description": "Kali command pattern for testdisk-1", "source": "kali_tools_full", "tags": ["testdisk-1"], "usage": "testdisk-1"}
+{"category": "kali", "command": "theHarvester -d kali.org -l 500 -b duckduckgo", "description": "Kali command pattern for theharvester", "source": "kali_tools_full", "tags": ["theharvester"], "usage": "theHarvester -d kali.org -l 500 -b duckduckgo"}
+{"category": "kali", "command": "theHarvester -h", "description": "Kali command pattern for theharvester", "source": "kali_tools_full", "tags": ["theharvester"], "usage": "theHarvester -h"}
+{"category": "kali", "command": "restfulHarvest -h", "description": "Kali command pattern for restfulharvest", "source": "kali_tools_full", "tags": ["restfulharvest"], "usage": "restfulHarvest -h"}
+{"category": "kali", "command": "theharvester-1", "description": "Kali command pattern for theharvester-1", "source": "kali_tools_full", "tags": ["theharvester-1"], "usage": "theharvester-1"}
+{"category": "kali", "command": "theharvester-2", "description": "Kali command pattern for theharvester-2", "source": "kali_tools_full", "tags": ["theharvester-2"], "usage": "theharvester-2"}
+{"category": "kali", "command": "tiger -h", "description": "Kali command pattern for tiger", "source": "kali_tools_full", "tags": ["tiger"], "usage": "tiger -h"}
+{"category": "kali", "command": "tiger-1", "description": "Kali command pattern for tiger-1", "source": "kali_tools_full", "tags": ["tiger-1"], "usage": "tiger-1"}
+{"category": "kali", "command": "tiger-otheros", "description": "Kali command pattern for tiger-otheros", "source": "kali_tools_full", "tags": ["tiger-otheros"], "usage": "tiger-otheros"}
+{"category": "kali", "command": "tigercron -h", "description": "Kali command pattern for tigercron", "source": "kali_tools_full", "tags": ["tigercron"], "usage": "tigercron -h"}
+{"category": "kali", "command": "tigexp --help", "description": "Kali command pattern for tigexp", "source": "kali_tools_full", "tags": ["tigexp"], "usage": "tigexp --help"}
+{"category": "kali", "command": "wafw00f -h", "description": "Kali command pattern for wafw00f", "source": "kali_tools_full", "tags": ["wafw00f"], "usage": "wafw00f -h"}
+{"category": "kali", "command": "wapiti -h", "description": "Kali command pattern for wapiti", "source": "kali_tools_full", "tags": ["wapiti"], "usage": "wapiti -h"}
+{"category": "kali", "command": "wapiti-1", "description": "Kali command pattern for wapiti-1", "source": "kali_tools_full", "tags": ["wapiti-1"], "usage": "wapiti-1"}
+{"category": "kali", "command": "wapiti-getcookie -h", "description": "Kali command pattern for wapiti-getcookie", "source": "kali_tools_full", "tags": ["wapiti-getcookie"], "usage": "wapiti-getcookie -h"}
+{"category": "kali", "command": "websploit", "description": "Kali command pattern for websploit", "source": "kali_tools_full", "tags": ["websploit"], "usage": "websploit"}
+{"category": "kali", "command": "wfuzz -c -z file,/usr/share/wfuzz/wordlist/general/common.txt --hc 404 http://192.168.1.202/FUZZ", "description": "Kali command pattern for wfuzz", "source": "kali_tools_full", "tags": ["wfuzz"], "usage": "wfuzz -c -z file,/usr/share/wfuzz/wordlist/general/common.txt --hc 404 http://192.168.1.202/FUZZ"}
+{"category": "kali", "command": "wfuzz --help", "description": "Kali command pattern for wfuzz", "source": "kali_tools_full", "tags": ["wfuzz"], "usage": "wfuzz --help"}
+{"category": "kali", "command": "whatweb -v -a 3 192.168.0.102", "description": "Kali command pattern for whatweb", "source": "kali_tools_full", "tags": ["whatweb"], "usage": "whatweb -v -a 3 192.168.0.102"}
+{"category": "kali", "command": "whatweb -h", "description": "Kali command pattern for whatweb", "source": "kali_tools_full", "tags": ["whatweb"], "usage": "whatweb -h"}
+{"category": "kali", "command": "wifiphisher -nJ -e \"Free Wi-Fi\" -T firmware-upgrade", "description": "Kali command pattern for wifiphisher", "source": "kali_tools_full", "tags": ["wifiphisher"], "usage": "wifiphisher -nJ -e \"Free Wi-Fi\" -T firmware-upgrade"}
+{"category": "kali", "command": "wifiphisher -h", "description": "Kali command pattern for wifiphisher", "source": "kali_tools_full", "tags": ["wifiphisher"], "usage": "wifiphisher -h"}
+{"category": "kali", "command": "wifipumpkin3 -h", "description": "Kali command pattern for wifipumpkin3", "source": "kali_tools_full", "tags": ["wifipumpkin3"], "usage": "wifipumpkin3 -h"}
+{"category": "kali", "command": "captiveflask -h", "description": "Kali command pattern for captiveflask", "source": "kali_tools_full", "tags": ["captiveflask"], "usage": "captiveflask -h"}
+{"category": "kali", "command": "evilqr3 -h", "description": "Kali command pattern for evilqr3", "source": "kali_tools_full", "tags": ["evilqr3"], "usage": "evilqr3 -h"}
+{"category": "kali", "command": "phishkin3 -h", "description": "Kali command pattern for phishkin3", "source": "kali_tools_full", "tags": ["phishkin3"], "usage": "phishkin3 -h"}
+{"category": "kali", "command": "sslstrip3 -h", "description": "Kali command pattern for sslstrip3", "source": "kali_tools_full", "tags": ["sslstrip3"], "usage": "sslstrip3 -h"}
+{"category": "kali", "command": "wifipumpkin3-1", "description": "Kali command pattern for wifipumpkin3-1", "source": "kali_tools_full", "tags": ["wifipumpkin3-1"], "usage": "wifipumpkin3-1"}
+{"category": "kali", "command": "wp3 -h", "description": "Kali command pattern for wp3", "source": "kali_tools_full", "tags": ["wp3"], "usage": "wp3 -h"}
+{"category": "kali", "command": "wifite -pow 50 -wps", "description": "Kali command pattern for wifite", "source": "kali_tools_full", "tags": ["wifite"], "usage": "wifite -pow 50 -wps"}
+{"category": "kali", "command": "wifite -h", "description": "Kali command pattern for wifite", "source": "kali_tools_full", "tags": ["wifite"], "usage": "wifite -h"}
+{"category": "kali", "command": "wireshark -h", "description": "Kali command pattern for wireshark", "source": "kali_tools_full", "tags": ["wireshark"], "usage": "wireshark -h"}
+{"category": "kali", "command": "asn2deb -h", "description": "Kali command pattern for asn2deb", "source": "kali_tools_full", "tags": ["asn2deb"], "usage": "asn2deb -h"}
+{"category": "kali", "command": "capinfos -h", "description": "Kali command pattern for capinfos", "source": "kali_tools_full", "tags": ["capinfos"], "usage": "capinfos -h"}
+{"category": "kali", "command": "captype -h", "description": "Kali command pattern for captype", "source": "kali_tools_full", "tags": ["captype"], "usage": "captype -h"}
+{"category": "kali", "command": "dumpcap -h", "description": "Kali command pattern for dumpcap", "source": "kali_tools_full", "tags": ["dumpcap"], "usage": "dumpcap -h"}
+{"category": "kali", "command": "editcap -h", "description": "Kali command pattern for editcap", "source": "kali_tools_full", "tags": ["editcap"], "usage": "editcap -h"}
+{"category": "kali", "command": "idl2deb -h", "description": "Kali command pattern for idl2deb", "source": "kali_tools_full", "tags": ["idl2deb"], "usage": "idl2deb -h"}
+{"category": "kali", "command": "idl2wrs", "description": "Kali command pattern for idl2wrs", "source": "kali_tools_full", "tags": ["idl2wrs"], "usage": "idl2wrs"}
+{"category": "kali", "command": "libwireshark-data", "description": "Kali command pattern for libwireshark-data", "source": "kali_tools_full", "tags": ["libwireshark-data"], "usage": "libwireshark-data"}
+{"category": "kali", "command": "libwireshark-dev", "description": "Kali command pattern for libwireshark-dev", "source": "kali_tools_full", "tags": ["libwireshark-dev"], "usage": "libwireshark-dev"}
+{"category": "kali", "command": "libwireshark19", "description": "Kali command pattern for libwireshark19", "source": "kali_tools_full", "tags": ["libwireshark19"], "usage": "libwireshark19"}
+{"category": "kali", "command": "libwiretap-dev", "description": "Kali command pattern for libwiretap-dev", "source": "kali_tools_full", "tags": ["libwiretap-dev"], "usage": "libwiretap-dev"}
+{"category": "kali", "command": "libwiretap16", "description": "Kali command pattern for libwiretap16", "source": "kali_tools_full", "tags": ["libwiretap16"], "usage": "libwiretap16"}
+{"category": "kali", "command": "libwsutil-dev", "description": "Kali command pattern for libwsutil-dev", "source": "kali_tools_full", "tags": ["libwsutil-dev"], "usage": "libwsutil-dev"}
+{"category": "kali", "command": "libwsutil17", "description": "Kali command pattern for libwsutil17", "source": "kali_tools_full", "tags": ["libwsutil17"], "usage": "libwsutil17"}
+{"category": "kali", "command": "mergecap -h", "description": "Kali command pattern for mergecap", "source": "kali_tools_full", "tags": ["mergecap"], "usage": "mergecap -h"}
+{"category": "kali", "command": "mmdbresolve -h", "description": "Kali command pattern for mmdbresolve", "source": "kali_tools_full", "tags": ["mmdbresolve"], "usage": "mmdbresolve -h"}
+{"category": "kali", "command": "randpkt -h", "description": "Kali command pattern for randpkt", "source": "kali_tools_full", "tags": ["randpkt"], "usage": "randpkt -h"}
+{"category": "kali", "command": "rawshark -h", "description": "Kali command pattern for rawshark", "source": "kali_tools_full", "tags": ["rawshark"], "usage": "rawshark -h"}
+{"category": "kali", "command": "reordercap -h", "description": "Kali command pattern for reordercap", "source": "kali_tools_full", "tags": ["reordercap"], "usage": "reordercap -h"}
+{"category": "kali", "command": "sharkd -h", "description": "Kali command pattern for sharkd", "source": "kali_tools_full", "tags": ["sharkd"], "usage": "sharkd -h"}
+{"category": "kali", "command": "strato -h", "description": "Kali command pattern for strato", "source": "kali_tools_full", "tags": ["strato"], "usage": "strato -h"}
+{"category": "kali", "command": "stratoshark -h", "description": "Kali command pattern for stratoshark", "source": "kali_tools_full", "tags": ["stratoshark"], "usage": "stratoshark -h"}
+{"category": "kali", "command": "stratoshark-1", "description": "Kali command pattern for stratoshark-1", "source": "kali_tools_full", "tags": ["stratoshark-1"], "usage": "stratoshark-1"}
+{"category": "kali", "command": "text2pcap -h", "description": "Kali command pattern for text2pcap", "source": "kali_tools_full", "tags": ["text2pcap"], "usage": "text2pcap -h"}
+{"category": "kali", "command": "tshark -f \"tcp port 80\" -i eth0", "description": "Kali command pattern for tshark", "source": "kali_tools_full", "tags": ["tshark"], "usage": "tshark -f \"tcp port 80\" -i eth0"}
+{"category": "kali", "command": "tshark -h", "description": "Kali command pattern for tshark", "source": "kali_tools_full", "tags": ["tshark"], "usage": "tshark -h"}
+{"category": "kali", "command": "tshark-1", "description": "Kali command pattern for tshark-1", "source": "kali_tools_full", "tags": ["tshark-1"], "usage": "tshark-1"}
+{"category": "kali", "command": "wireshark-1", "description": "Kali command pattern for wireshark-1", "source": "kali_tools_full", "tags": ["wireshark-1"], "usage": "wireshark-1"}
+{"category": "kali", "command": "wireshark-common", "description": "Kali command pattern for wireshark-common", "source": "kali_tools_full", "tags": ["wireshark-common"], "usage": "wireshark-common"}
+{"category": "kali", "command": "wireshark-dev", "description": "Kali command pattern for wireshark-dev", "source": "kali_tools_full", "tags": ["wireshark-dev"], "usage": "wireshark-dev"}
+{"category": "kali", "command": "wireshark-doc", "description": "Kali command pattern for wireshark-doc", "source": "kali_tools_full", "tags": ["wireshark-doc"], "usage": "wireshark-doc"}
+{"category": "kali", "command": "wpscan --url http://wordpress.local --enumerate p", "description": "Kali command pattern for wpscan", "source": "kali_tools_full", "tags": ["wpscan"], "usage": "wpscan --url http://wordpress.local --enumerate p"}
+{"category": "kali", "command": "wpscan -h", "description": "Kali command pattern for wpscan", "source": "kali_tools_full", "tags": ["wpscan"], "usage": "wpscan -h"}
+{"category": "kali", "command": "xsser -h", "description": "Kali command pattern for xsser", "source": "kali_tools_full", "tags": ["xsser"], "usage": "xsser -h"}
+{"category": "kali", "command": "yara -h", "description": "Kali command pattern for yara", "source": "kali_tools_full", "tags": ["yara"], "usage": "yara -h"}
+{"category": "kali", "command": "libyara-dev", "description": "Kali command pattern for libyara-dev", "source": "kali_tools_full", "tags": ["libyara-dev"], "usage": "libyara-dev"}
+{"category": "kali", "command": "libyara10", "description": "Kali command pattern for libyara10", "source": "kali_tools_full", "tags": ["libyara10"], "usage": "libyara10"}
+{"category": "kali", "command": "yara-1", "description": "Kali command pattern for yara-1", "source": "kali_tools_full", "tags": ["yara-1"], "usage": "yara-1"}
+{"category": "kali", "command": "yara-doc", "description": "Kali command pattern for yara-doc", "source": "kali_tools_full", "tags": ["yara-doc"], "usage": "yara-doc"}
+{"category": "kali", "command": "yarac -h", "description": "Kali command pattern for yarac", "source": "kali_tools_full", "tags": ["yarac"], "usage": "yarac -h"}
