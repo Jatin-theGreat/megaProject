@@ -27,36 +27,36 @@ inline ghost rendering, and command execution are not implemented here.
 
 ```text
 inlinecli-assistant/
-├── data/
-│   └── kali_commands.jsonl          # generated/normalized command KB
-├── scripts/
-│   ├── demo_objectives.sh           # professor-facing objective demo
-│   ├── install_kali.sh              # Kali/Zsh install helper
-│   └── normalize_kali_json.py       # converts scraped Kali JSON to JSONL KB
-├── src/inlinecli/
-│   ├── cache.py                     # Objective 2: fast prefix cache
-│   ├── cli.py                       # CLI entry point
-│   ├── config.py                    # path/config helpers
-│   ├── context.py                   # Objective 1: context acquisition
-│   ├── domain.py                    # dataclasses/entities
-│   ├── kb.py                        # KB loading/normalization support
-│   ├── rag.py                       # Objective 3: RAG engine
-│   ├── text.py                      # tokenization/text utilities
-│   └── resources/
-│       └── commands.sample.jsonl    # fallback KB
-├── tests/
-│   ├── test_cache.py
-│   ├── test_context.py
-│   └── test_rag.py
-└── zsh/
-    └── inlinecli.zsh                # Kali/Zsh integration widget
+|-- data/
+|   `-- kali_commands.jsonl          # generated/normalized command KB
+|-- scripts/
+|   |-- demo_objectives.sh           # professor-facing objective demo
+|   |-- install_kali.sh              # Kali/Zsh install helper
+|   `-- normalize_kali_json.py       # converts scraped Kali JSON to JSONL KB
+|-- src/inlinecli/
+|   |-- cache.py                     # Objective 2: fast prefix cache
+|   |-- cli.py                       # CLI entry point
+|   |-- config.py                    # path/config helpers
+|   |-- context.py                   # Objective 1: context acquisition
+|   |-- domain.py                    # dataclasses/entities
+|   |-- kb.py                        # KB loading/normalization support
+|   |-- rag.py                       # Objective 3: RAG engine
+|   |-- text.py                      # tokenization/text utilities
+|   `-- resources/
+|       `-- commands.sample.jsonl    # fallback KB
+|-- tests/
+|   |-- test_cache.py
+|   |-- test_context.py
+|   `-- test_rag.py
+`-- zsh/
+    `-- inlinecli.zsh                # Kali/Zsh integration widget
 ```
 
 ## Install On Kali
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/inlinecli-assistant.git
-cd inlinecli-assistant
+git clone https://github.com/Jatin-theGreat/megaProject.git
+cd megaProject
 bash scripts/install_kali.sh
 ```
 
@@ -118,6 +118,6 @@ git init
 git add .
 git commit -m "Initial InlineCLI objectives 1-3 implementation"
 git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/inlinecli-assistant.git
+git remote add origin https://github.com/Jatin-theGreat/megaProject.git
 git push -u origin main
 ```
